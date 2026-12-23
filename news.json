@@ -1,4 +1,82 @@
 {
-  "updated_at": "Dec 23, 2026 at 08:14 AM",
-  "cards": []
+  "updated_at": "Dec 23, 2026 at 08:24 AM",
+  "cards": [
+    {
+      "category": "Gold Price Karur",
+      "title": "Gold Rate Today in Karur (1g)",
+      "link": "https://www.goodreturns.in/gold-rates/karur.html",
+      "score": 10,
+      "bullets": [
+        "24K: \u20b912,611/g (increased by \u20b922 vs yesterday)",
+        "22K: \u20b911,560/g (increased by \u20b920 vs yesterday)",
+        "18K: \u20b99,460/g (increased by \u20b918 vs yesterday)"
+      ]
+    },
+    {
+      "category": "Tamil Nadu Politics",
+      "title": "Northeast monsoon deficit: 24 Tamil Nadu districts declared drought-affected; CM Vijay orders \u20b91,000 crore relief to farmers",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-24-tamil-nadu-districts-declared-drought-affected-cm-vijay-orders-1000-crore-relief-to-farmers/article71847659.ece",
+      "score": 9,
+      "bullets": [
+        "The Tamil Nadu government declared 24 out of 38 districts as drought-affected due to a Northeast monsoon deficit.",
+        "Chief Minister C. Joseph Vijay allocated \u20b91,000 crore in the first phase as relief to affected farmers.",
+        "Assessments were conducted based on scientific and technical parameters prescribed in the government of India\u2019s Manual for Drought Management."
+      ]
+    },
+    {
+      "category": "World Business",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "score": 9,
+      "bullets": [
+        "China and the European Union have criticised new US legislation restricting overseas sales of advanced AI chips and requiring firms to track products.",
+        "The US House of Representatives passed the legislation in a 331-0 vote after the Senate unanimously passed the package.",
+        "The EU warned the legislation could disrupt global supply chains and negatively impact economies, stating it is ready to defend its economic interests."
+      ]
+    },
+    {
+      "category": "India Business",
+      "title": "Lloyds Metals and Energy shares jump 6% on signing of term sheet for Panguna Copper-Gold Project",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/lloyds-metals-and-energy-shares-jump-6-on-signing-of-term-sheet-for-panguna-copper-gold-project/articleshow/136971148.cms",
+      "score": 8,
+      "bullets": [
+        "Lloyds Metals and Energy shares jumped 6% following the signing of a term sheet for the Panguna Copper-Gold Project.",
+        "The step-down subsidiary, Lloyds Panguna Metals and Energy, executed the term sheet with Bougainville Minerals and the Autonomous Bougainville Government.",
+        "The term sheet appoints the subsidiary as the exclusive and irrevocable development partner for the Life of Panguna Mine."
+      ]
+    },
+    {
+      "category": "India Business",
+      "title": "Capri Global shares rebound 13% after 23% plunge in just two trading sessions. What\u2019s happening?",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/capri-global-shares-rebound-13-after-23-plunge-in-just-two-trading-sessions-whats-happening/articleshow/136970317.cms",
+      "score": 8,
+      "bullets": [
+        "Capri Global shares rebounded 13% following a 23% plunge across the previous two trading sessions.",
+        "The stock decline followed a Rs 3,500 crore qualified institutional placement (QIP) issuing 15.91 crore equity shares at Rs 220 each.",
+        "Managing Director Rajesh Sharma stated the funds will reinforce the balance sheet, support lending growth, and facilitate loan repayments."
+      ]
+    },
+    {
+      "category": "India Business",
+      "title": "Rs 3,400 crore buyback! Vedanta Aluminium Metal shares gain 3% as firm plans to repurchase 8 crore shares",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-3400-crore-buyback-vedanta-aluminium-metal-shares-in-focus-as-firm-plans-to-repurchase-8-crore-shares/articleshow/136968113.cms",
+      "score": 8,
+      "bullets": [
+        "Vedanta Aluminium announced a Rs 3,400 crore buyback plan to repurchase 8 crore shares at Rs 425 per share in cash.",
+        "December 29, 2026, has been set as the record date to determine eligible shareholders for the buyback.",
+        "Vedanta Aluminium's consolidated net profit more than doubled, rising 105% year-on-year to Rs 6,187 crore in the September quarter."
+      ]
+    },
+    {
+      "category": "India Business",
+      "title": "Cochin Shipyard, GRSE, Mazagon Dock shares plunge up to 33% in 2026 but will they rally in 2027? Analysts list key triggers",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/cochin-shipyard-grse-mazagon-dock-shares-plunge-up-to-33-in-2026-but-will-they-rally-in-2027-analysts-list-key-triggers/articleshow/136970505.cms",
+      "score": 7,
+      "bullets": [
+        "Cochin Shipyard, Mazagon Dock, and GRSE shares tumbled between 10% and 33% in 2026 despite the Nifty India Defence index gaining over 28%.",
+        "Over a five-year period, Mazagon Dock, Cochin Shipyard, and GRSE have delivered long-term multibagger returns ranging from over 550% to 1,410%.",
+        "GRSE's order book increased to approximately Rs 44,846 crore following the Next Generation Corvette contract."
+      ]
+    }
+  ]
 }
