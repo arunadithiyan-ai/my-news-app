@@ -27,8 +27,6 @@
       --gold-border: #d97706;
       --gold-title: #92400e;
       --gold-text: #451a03;
-      --score-bg: #e6f4ea;
-      --score-text: #166534;
       --badge-bg: #f5e6cc;
       --badge-text: #92400e;
       --toast-bg: #2c241b;
@@ -53,8 +51,6 @@
       --gold-border: #ca8a04;
       --gold-title: #fde047;
       --gold-text: #fef9c3;
-      --score-bg: #0b3b2e;
-      --score-text: #6ee7b7;
       --badge-bg: #1e3a5f;
       --badge-text: #93c5fd;
       --toast-bg: #f1f5f9;
@@ -355,15 +351,6 @@
     [data-theme="dark"] .cat-w-biz { color: #a5b4fc; background: #1e1b4b; }
     [data-theme="dark"] .cat-in-pol { color: #fda4af; background: #4c0519; }
     [data-theme="dark"] .cat-epl { color: #86efac; background: #14532d; }
-
-    .score {
-      font-size: 0.68rem;
-      font-weight: 700;
-      color: var(--score-text);
-      background: var(--score-bg);
-      padding: 3px 8px;
-      border-radius: 6px;
-    }
 
     .action-btn {
       background: transparent;
@@ -799,7 +786,6 @@
               <div class="card-meta">
                 <div class="meta-left">
                   <span class="cat ${getCatClass(c.category)}">${c.category}</span>
-                  ${c.score ? `<span class="score">${c.score}/10</span>` : ""}
                 </div>
                 <div class="card-actions">
                   <button class="action-btn share-btn" data-title="${encodedTitle}" data-link="${encodedLink}" title="Share story">Share</button>
