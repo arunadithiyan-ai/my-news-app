@@ -19,8 +19,10 @@ GEMINI_MODEL = "gemini-3.5-flash-lite"
 SEEN_FILE = "seen.json"
 NEWS_FILE = "news.json"
 MAX_SEEN = 500
-MAX_CARDS = 25
-CUTOFF = datetime.now() - timedelta(hours=72)
+MAX_PER_CATEGORY = 5
+BREAKING_SCORE = 9
+CUTOFF = datetime.now() - timedelta(hours=14)
+API_DELAY_SECONDS = 2.5
 
 FEEDS = {
     "Karur News": [
@@ -76,45 +78,29 @@ def save_seen(seen_list):
     with open(SEEN_FILE, "w") as f:
         json.dump(seen_list[-MAX_SEEN:], f, indent=2)
 
-def load_previous_cards():
-    """Load non-gold cards from the previous news.json so categories stay populated."""
-    if not os.path.exists(NEWS_FILE):
-        return []
-    try:
-        with open(NEWS_FILE, "r") as f:
-            data = json.load(f)
-        prev = []
-        for c in data.get("cards", []):
-            if c.get("category") == "Gold Price Karur":
-                continue
-            saved_at = c.get("saved_at")
-            if saved_at:
-                try:
-                    dt = datetime.fromisoformat(saved_at)
-                    if dt < CUTOFF:
-                        continue
-                except Exception:
-                    pass
-            prev.append(c)
-        return prev
-    except Exception:
-        return []
-
-def ask_ollama(prompt):
+def ask_ollama(prompt, max_retries=3):
     api_key = os.environ.get("GEMINI_API_KEY")
     if api_key:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={api_key}"
-        res = requests.post(
-            url,
-            json={
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"responseMimeType": "application/json"},
-            },
-            timeout=60,
-        )
+        for attempt in range(max_retries):
+            res = requests.post(
+                url,
+                json={
+                    "contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {"responseMimeType": "application/json"},
+                },
+                timeout=60,
+            )
+            if res.status_code in (429, 503):
+                wait = 8 * (2 ** attempt)
+                print(f"    [rate/server {res.status_code}] waiting {wait}s before retry {attempt + 1}/{max_retries}...")
+                time.sleep(wait)
+                continue
+            res.raise_for_status()
+            text = res.json()["candidates"][0]["content"]["parts"][0]["text"]
+            time.sleep(API_DELAY_SECONDS)
+            return json.loads(text)
         res.raise_for_status()
-        text = res.json()["candidates"][0]["content"]["parts"][0]["text"]
-        return json.loads(text)
 
     res = requests.post(
         "http://localhost:11434/api/generate",
@@ -188,9 +174,7 @@ Article:
 """
     return ask_ollama(prompt)
 
-# --- Anti-Hallucination Layer 1: Deterministic Number Check ---
 def verify_numbers(bullets, source_text):
-    """Return any numbers in the bullets that do NOT appear in source_text."""
     normalized_source = source_text.replace(",", "")
     missing = []
     for bullet in bullets:
@@ -199,9 +183,7 @@ def verify_numbers(bullets, source_text):
                 missing.append(num)
     return missing
 
-# --- Anti-Hallucination Layer 2: LLM-as-a-Judge ---
 def verify_facts_with_ai(title, source_text, bullets):
-    """Check if every claim, name, and number in the bullets is supported by the source."""
     prompt = f"""You are a strict fact-checker. Compare the bullets against the source title and article text.
 Check whether EVERY claim, name, and number in the bullets is explicitly supported by the source.
 If ANY bullet invents a name, swaps a person (e.g. wrong CM/minister), or adds outside facts not in the source, mark "supported" as false.
@@ -258,30 +240,25 @@ except Exception as e:
 
 seen_list = load_seen()
 seen_links = set(seen_list)
-previous_cards = load_previous_cards()
 raw_cards = []
-stats = {"kept": 0, "skipped_score": 0, "rejected_nums": 0, "rejected_ai": 0}
+stats = {"kept": 0, "skipped_score": 0, "rejected_nums": 0, "rejected_ai": 0, "errors": 0}
 now_iso = datetime.now().isoformat()
 
 for category, urls in FEEDS.items():
     print(f"\nFetching {category} from {len(urls)} source(s)...")
     threshold = MIN_SCORE.get(category, 5)
+    cat_kept = 0
 
     for url in urls:
         feed = feedparser.parse(url)
-        for entry in feed.entries[:10]:
-            # 1. 72-hour freshness filter
+        for entry in feed.entries[:6]:
             if hasattr(entry, "published_parsed") and entry.published_parsed:
                 pub_date = datetime.fromtimestamp(time.mktime(entry.published_parsed))
                 if pub_date < CUTOFF:
                     continue
 
-            # 2. Skip already-seen links
             if entry.link in seen_links:
                 continue
-
-            seen_links.add(entry.link)
-            seen_list.append(entry.link)
 
             downloaded = trafilatura.fetch_url(entry.link)
             text = trafilatura.extract(downloaded, include_tables=True) if downloaded else ""
@@ -291,6 +268,11 @@ for category, urls in FEEDS.items():
             try:
                 ai = score_and_summarize(category, entry.title, text)
                 score = int(ai.get("score", 0))
+
+                # Mark as seen only after API succeeds
+                seen_links.add(entry.link)
+                seen_list.append(entry.link)
+
                 if score < threshold:
                     stats["skipped_score"] += 1
                     print(f"  -> SKIP ({score}/10): {entry.title[:50]}")
@@ -299,14 +281,12 @@ for category, urls in FEEDS.items():
                 bullets = ai.get("bullets", [])[:3]
                 source_combined = f"{entry.title}\n{text}"
 
-                # Layer 1: Deterministic number check
                 bad_nums = verify_numbers(bullets, source_combined)
                 if bad_nums:
                     stats["rejected_nums"] += 1
                     print(f"  -> REJECTED [nums {bad_nums}]: {entry.title[:45]}")
                     continue
 
-                # Layer 2: LLM-as-a-Judge fact check
                 check = verify_facts_with_ai(entry.title, text, bullets)
                 if not check.get("supported", True):
                     stats["rejected_ai"] += 1
@@ -314,6 +294,7 @@ for category, urls in FEEDS.items():
                     continue
 
                 stats["kept"] += 1
+                cat_kept += 1
                 raw_cards.append({
                     "category": category,
                     "title": entry.title,
@@ -324,23 +305,31 @@ for category, urls in FEEDS.items():
                 })
                 print(f"  -> KEPT & VERIFIED ({score}/10): {entry.title[:45]}")
             except Exception as e:
+                stats["errors"] += 1
                 print(f"  -> Error: {e}")
 
 save_seen(seen_list)
 
-# Merge new cards with recent previous cards (avoid duplicate links)
-merged_by_link = {}
-for c in raw_cards + previous_cards:
-    link = c.get("link")
-    if link and link not in merged_by_link:
-        merged_by_link[link] = c
+unique_cards = deduplicate_cards(raw_cards)
 
-merged_cards = list(merged_by_link.values())
-unique_cards = deduplicate_cards(merged_cards)
-unique_cards.sort(key=lambda c: (c.get("score", 0), c.get("saved_at", "")), reverse=True)
-unique_cards = unique_cards[:MAX_CARDS]
+# Balance per category: top 5 per category + Breaking News Override (score >= 9)
+by_cat = {}
+for c in unique_cards:
+    by_cat.setdefault(c["category"], []).append(c)
 
-final_cards = ([gold_card] if gold_card else []) + unique_cards
+balanced_cards = []
+cat_counts = {}
+for cat, items in by_cat.items():
+    items.sort(key=lambda c: (c.get("score", 0), c.get("saved_at", "")), reverse=True)
+    kept = [
+        item for i, item in enumerate(items)
+        if i < MAX_PER_CATEGORY or item.get("score", 0) >= BREAKING_SCORE
+    ]
+    cat_counts[cat] = len(kept)
+    balanced_cards.extend(kept)
+
+balanced_cards.sort(key=lambda c: (c.get("score", 0), c.get("saved_at", "")), reverse=True)
+final_cards = ([gold_card] if gold_card else []) + balanced_cards
 
 output = {
     "updated_at": datetime.now().strftime("%b %d, %Y at %I:%M %p"),
@@ -352,8 +341,9 @@ with open(NEWS_FILE, "w") as f:
 
 print("\n--- Run Summary ---")
 print(f"New verified & kept:    {stats['kept']}")
-print(f"Carried from previous:  {len(previous_cards)}")
 print(f"Skipped (low score):    {stats['skipped_score']}")
 print(f"Rejected (bad numbers): {stats['rejected_nums']}")
 print(f"Rejected (fact-check):  {stats['rejected_ai']}")
+print(f"API errors:             {stats['errors']}")
+print(f"Per-category kept:      {cat_counts}")
 print(f"Final unique cards:     {len(final_cards)}")
