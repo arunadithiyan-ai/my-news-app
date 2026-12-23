@@ -17,8 +17,10 @@ BROWSER_HEADERS = {
 
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 SEEN_FILE = "seen.json"
+NEWS_FILE = "news.json"
 MAX_SEEN = 500
-CUTOFF = datetime.now() - timedelta(hours=36)
+MAX_CARDS = 25
+CUTOFF = datetime.now() - timedelta(hours=72)
 
 FEEDS = {
     "Karur News": [
@@ -52,13 +54,13 @@ FEEDS = {
 }
 
 MIN_SCORE = {
-    "Karur News": 5,
-    "Tamil Nadu Business": 6,
-    "Tamil Nadu Politics": 7,
-    "India Business": 7,
-    "World Business": 7,
-    "Indian Politics": 7,
-    "Premier League": 7,
+    "Karur News": 4,
+    "Tamil Nadu Business": 5,
+    "Tamil Nadu Politics": 5,
+    "India Business": 6,
+    "World Business": 6,
+    "Indian Politics": 5,
+    "Premier League": 5,
 }
 
 def load_seen():
@@ -73,6 +75,30 @@ def load_seen():
 def save_seen(seen_list):
     with open(SEEN_FILE, "w") as f:
         json.dump(seen_list[-MAX_SEEN:], f, indent=2)
+
+def load_previous_cards():
+    """Load non-gold cards from the previous news.json so categories stay populated."""
+    if not os.path.exists(NEWS_FILE):
+        return []
+    try:
+        with open(NEWS_FILE, "r") as f:
+            data = json.load(f)
+        prev = []
+        for c in data.get("cards", []):
+            if c.get("category") == "Gold Price Karur":
+                continue
+            saved_at = c.get("saved_at")
+            if saved_at:
+                try:
+                    dt = datetime.fromisoformat(saved_at)
+                    if dt < CUTOFF:
+                        continue
+                except Exception:
+                    pass
+            prev.append(c)
+        return prev
+    except Exception:
+        return []
 
 def ask_ollama(prompt):
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -147,7 +173,7 @@ Score this article's importance from 1 to 10:
 - 1-3: Fluff, clickbait, gossip, horoscope, ads.
 
 Category: {category}
-Write 3 short, factual bullet points ONLY if score >= 5.
+Write 3 short, factual bullet points ONLY if score >= 4.
 CRITICAL: NEVER invent names, numbers, or facts not explicitly stated in the title or text.
 
 Reply ONLY with valid JSON:
@@ -232,17 +258,19 @@ except Exception as e:
 
 seen_list = load_seen()
 seen_links = set(seen_list)
+previous_cards = load_previous_cards()
 raw_cards = []
 stats = {"kept": 0, "skipped_score": 0, "rejected_nums": 0, "rejected_ai": 0}
+now_iso = datetime.now().isoformat()
 
 for category, urls in FEEDS.items():
     print(f"\nFetching {category} from {len(urls)} source(s)...")
-    threshold = MIN_SCORE.get(category, 7)
+    threshold = MIN_SCORE.get(category, 5)
 
     for url in urls:
         feed = feedparser.parse(url)
-        for entry in feed.entries[:5]:
-            # 1. 36-hour freshness filter
+        for entry in feed.entries[:10]:
+            # 1. 72-hour freshness filter
             if hasattr(entry, "published_parsed") and entry.published_parsed:
                 pub_date = datetime.fromtimestamp(time.mktime(entry.published_parsed))
                 if pub_date < CUTOFF:
@@ -292,6 +320,7 @@ for category, urls in FEEDS.items():
                     "link": entry.link,
                     "score": score,
                     "bullets": bullets,
+                    "saved_at": now_iso,
                 })
                 print(f"  -> KEPT & VERIFIED ({score}/10): {entry.title[:45]}")
             except Exception as e:
@@ -299,8 +328,18 @@ for category, urls in FEEDS.items():
 
 save_seen(seen_list)
 
-unique_cards = deduplicate_cards(raw_cards)
-unique_cards.sort(key=lambda c: c.get("score", 0), reverse=True)
+# Merge new cards with recent previous cards (avoid duplicate links)
+merged_by_link = {}
+for c in raw_cards + previous_cards:
+    link = c.get("link")
+    if link and link not in merged_by_link:
+        merged_by_link[link] = c
+
+merged_cards = list(merged_by_link.values())
+unique_cards = deduplicate_cards(merged_cards)
+unique_cards.sort(key=lambda c: (c.get("score", 0), c.get("saved_at", "")), reverse=True)
+unique_cards = unique_cards[:MAX_CARDS]
+
 final_cards = ([gold_card] if gold_card else []) + unique_cards
 
 output = {
@@ -308,11 +347,12 @@ output = {
     "cards": final_cards,
 }
 
-with open("news.json", "w") as f:
+with open(NEWS_FILE, "w") as f:
     json.dump(output, f, indent=2)
 
 print("\n--- Run Summary ---")
-print(f"Verified & kept:        {stats['kept']}")
+print(f"New verified & kept:    {stats['kept']}")
+print(f"Carried from previous:  {len(previous_cards)}")
 print(f"Skipped (low score):    {stats['skipped_score']}")
 print(f"Rejected (bad numbers): {stats['rejected_nums']}")
 print(f"Rejected (fact-check):  {stats['rejected_ai']}")
