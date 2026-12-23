@@ -15,6 +15,7 @@ BROWSER_HEADERS = {
     )
 }
 
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 SEEN_FILE = "seen.json"
 MAX_SEEN = 500
 CUTOFF = datetime.now() - timedelta(hours=36)
@@ -26,7 +27,6 @@ FEEDS = {
     ],
     "Tamil Nadu Business": [
         "https://news.google.com/rss/search?q=Tamil+Nadu+business+economy&hl=en-IN&gl=IN&ceid=IN:en",
-        "https://www.thehindu.com/news/national/tamil-nadu/feeder/default.rss",
     ],
     "Tamil Nadu Politics": [
         "https://news.google.com/rss/search?q=Tamil+Nadu+politics&hl=en-IN&gl=IN&ceid=IN:en",
@@ -77,7 +77,7 @@ def save_seen(seen_list):
 def ask_ollama(prompt):
     api_key = os.environ.get("GEMINI_API_KEY")
     if api_key:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={api_key}"
         res = requests.post(
             url,
             json={
@@ -221,7 +221,7 @@ Headlines:
         return cards
 
 # --- Main pipeline ---
-mode = "Gemini API (cloud)" if os.environ.get("GEMINI_API_KEY") else "Ollama (local qwen3:8b)"
+mode = f"Gemini API ({GEMINI_MODEL})" if os.environ.get("GEMINI_API_KEY") else "Ollama (local qwen3:8b)"
 print(f"Running with: {mode}")
 
 gold_card = None
