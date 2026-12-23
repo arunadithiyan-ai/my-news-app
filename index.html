@@ -67,6 +67,18 @@
       transition: background-color 0.3s ease, color 0.3s ease;
     }
 
+    /* Warm morning sun glow for Morning Brief */
+    [data-theme="light"] body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(251, 191, 36, 0.22) 0%, rgba(253, 230, 138, 0.08) 28%, transparent 55%),
+        radial-gradient(circle at 88% 82%, rgba(217, 119, 6, 0.06) 0%, transparent 45%);
+    }
+
     /* Tiny starry night sky overlay for Evening Brief */
     [data-theme="dark"] body::before {
       content: "";
