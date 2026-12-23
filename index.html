@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>My Brief</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="My Brief" />
+  <meta name="theme-color" content="#0f172a" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f172a;
+      --gold-bg: linear-gradient(135deg, #fef9c3 0%, #fde68a 100%);
+      --gold-border: #eab308;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 48px;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(248, 250, 252, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 16px 10px;
+    }
+    .header-top {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; }
+    .updated { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
+    .customize-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pills {
+      max-width: 720px;
+      margin: 10px auto 0;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .pills::-webkit-scrollbar { display: none; }
+    .pill {
+      flex: 0 0 auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    main {
+      max-width: 720px;
+      margin: 16px auto 0;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .gold-banner {
+      background: var(--gold-bg);
+      border: 1px solid var(--gold-border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .gold-title {
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #854d0e;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+    .gold-banner ul { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+    .gold-banner li { font-size: 0.92rem; font-weight: 600; color: #422006; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .cat {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0369a1;
+      background: #e0f2fe;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .score {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #166534;
+      background: #dcfce7;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .card h2 {
+      font-size: 1.02rem;
+      line-height: 1.35;
+      margin-bottom: 10px;
+    }
+    .card h2 a { color: var(--text); text-decoration: none; }
+    .card h2 a:hover { text-decoration: underline; }
+    .card ul {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      color: #334155;
+      font-size: 0.9rem;
+      line-height: 1.45;
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 40px 16px;
+      font-size: 0.95rem;
+    }
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      z-index: 50;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff;
+      width: 100%;
+      max-width: 480px;
+      border-radius: 18px 18px 0 0;
+      padding: 20px;
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+    .modal h3 { font-size: 1.1rem; margin-bottom: 6px; }
+    .modal p { font-size: 0.82rem; color: var(--muted); margin-bottom: 14px; }
+    .toggle-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .btn-save {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 18px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <div>
+        <h1>My Brief</h1>
+        <div class="updated" id="updated">Loading...</div>
+      </div>
+      <button class="customize-btn" id="openCustomize">Customize</button>
+    </div>
+    <div class="pills" id="pills"></div>
+  </header>
+
+  <main id="feed"></main>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <h3>Customize Your Brief</h3>
+      <p>Pick which categories show up on this device (saved privately in your browser).</p>
+      <div id="toggleList"></div>
+      <div class="modal-actions">
+        <button class="btn-save" id="saveCustomize">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "my_brief_hidden_cats";
+    let allCards = [];
+    let allCategories = [];
+    let activeCategory = "All";
+    let hiddenCats = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+
+    function renderPills() {
+      const container = document.getElementById("pills");
+      const visibleCats = allCategories.filter(c => c !== "Gold Price Karur" && !hiddenCats.has(c));
+      const pills = ["All", ...visibleCats];
+      container.innerHTML = pills.map(cat =>
+        `<button class="pill ${activeCategory === cat ? "active" : ""}" data-cat="${cat}">${cat}</button>`
+      ).join("");
+      container.querySelectorAll(".pill").forEach(btn => {
+        btn.onclick = () => {
+          activeCategory = btn.dataset.cat;
+          renderPills();
+          renderFeed();
+        };
+      });
+    }
+
+    function renderFeed() {
+      const feed = document.getElementById("feed");
+      const gold = allCards.find(c => c.category === "Gold Price Karur");
+      let html = "";
+
+      if (gold && !hiddenCats.has("Gold Price Karur") && activeCategory === "All") {
+        html += `
+          <section class="gold-banner">
+            <div class="gold-title">Gold Rate Today — Karur (1g)</div>
+            <ul>${(gold.bullets || []).map(b => `<li>${b}</li>`).join("")}</ul>
+          </section>
+        `;
+      }
+
+      const stories = allCards.filter(c => {
+        if (c.category === "Gold Price Karur") return false;
+        if (hiddenCats.has(c.category)) return false;
+        if (activeCategory !== "All" && c.category !== activeCategory) return false;
+        return true;
+      });
+
+      if (!stories.length) {
+        html += `<div class="empty">No stories match this filter yet.</div>`;
+      } else {
+        html += stories.map(c => `
+          <article class="card">
+            <div class="card-meta">
+              <span class="cat">${c.category}</span>
+              ${c.score ? `<span class="score">${c.score}/10</span>` : ""} </div> <h2><a href="${c.link}" target="_blank" rel="noopener">${c.title}</a></h2> <ul>${(c.bullets \vert{}\vert{} []).map(b => `<li>${b}</li>`).join("")}</ul>
+          </article>
+        `).join("");
+      }
+
+      feed.innerHTML = html;
+    }
+
+    function openModal() {
+      const list = document.getElementById("toggleList");
+      list.innerHTML = allCategories.map(cat => `
+        <label class="toggle-row">
+          <span>${cat}</span>
+          <input type="checkbox" data-cat="${cat}" ${!hiddenCats.has(cat) ? "checked" : ""} />
+        </label>
+      `).join("");
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    document.getElementById("openCustomize").onclick = openModal;
+    document.getElementById("saveCustomize").onclick = () => {
+      hiddenCats = new Set();
+      document.querySelectorAll("#toggleList input[type=checkbox]").forEach(cb => {
+        if (!cb.checked) hiddenCats.add(cb.dataset.cat);
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...hiddenCats]));
+      if (activeCategory !== "All" && hiddenCats.has(activeCategory)) activeCategory = "All";
+      document.getElementById("modalBackdrop").classList.remove("open");
+      renderPills();
+      renderFeed();
+    };
+    document.getElementById("modalBackdrop").onclick = (e) => {
+      if (e.target.id === "modalBackdrop") e.target.classList.remove("open");
+    };
+
+    fetch("news.json?t=" + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById("updated").textContent = "Updated " + (data.updated_at || "recently");
+        allCards = data.cards || [];
+        allCategories = [...new Set(allCards.map(c => c.category))];
+        renderPills();
+        renderFeed();
+      })
+      .catch(() => {
+        document.getElementById("updated").textContent = "Could not load news.json";
+      });
+  </script>
+</body>
+</html>
