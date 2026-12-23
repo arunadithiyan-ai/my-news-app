@@ -8,35 +8,75 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="My Brief" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="theme-color" content="#f5efe6" id="themeColorMeta" />
   <style>
+    /* Day Briefing — Warm Beige Light Mode */
     :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --accent: #0f172a;
-      --gold-bg: linear-gradient(135deg, #fef9c3 0%, #fde68a 100%);
-      --gold-border: #eab308;
+      --bg: #f5efe6;
+      --surface: #fffdf9;
+      --header-bg: rgba(245, 239, 230, 0.9);
+      --text: #2c241b;
+      --text-secondary: #4e4234;
+      --muted: #7c6d5a;
+      --border: #e5d9c8;
+      --accent: #b45309;
+      --accent-text: #fffdf9;
+      --input-bg: #ebe1d2;
+      --gold-bg: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+      --gold-border: #d97706;
+      --gold-title: #92400e;
+      --gold-text: #451a03;
+      --score-bg: #e6f4ea;
+      --score-text: #166534;
+      --badge-bg: #f5e6cc;
+      --badge-text: #92400e;
+      --shadow: 0 2px 10px rgba(74, 55, 32, 0.06);
     }
+
+    /* Evening Briefing — Dark Blue Night Mode */
+    [data-theme="dark"] {
+      --bg: #0b1628;
+      --surface: #13223b;
+      --header-bg: rgba(11, 22, 40, 0.9);
+      --text: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --muted: #94a3b8;
+      --border: #23385b;
+      --accent: #60a5fa;
+      --accent-text: #0b1628;
+      --input-bg: #162947;
+      --gold-bg: linear-gradient(135deg, #3b2606 0%, #5c3a0b 100%);
+      --gold-border: #ca8a04;
+      --gold-title: #fde047;
+      --gold-text: #fef9c3;
+      --score-bg: #0b3b2e;
+      --score-text: #6ee7b7;
+      --badge-bg: #1e3a5f;
+      --badge-text: #93c5fd;
+      --shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      padding-bottom: 48px;
+      padding-bottom: 56px;
       -webkit-font-smoothing: antialiased;
+      transition: background 0.3s ease, color 0.3s ease;
     }
+
     header {
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(248, 250, 252, 0.92);
-      backdrop-filter: blur(12px);
+      background: var(--header-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
       padding: 14px 16px 10px;
     }
+
     .header-top {
       max-width: 720px;
       margin: 0 auto;
@@ -45,11 +85,59 @@
       align-items: center;
       gap: 12px;
     }
-    h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; }
-    .updated { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sky-icon {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.025em; }
+
+    .edition-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .updated { font-size: 0.74rem; color: var(--muted); margin-top: 2px; }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      width: 34px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
     .customize-btn {
       background: var(--accent);
-      color: #fff;
+      color: var(--accent-text);
       border: none;
       border-radius: 999px;
       padding: 7px 14px;
@@ -57,19 +145,39 @@
       font-weight: 600;
       cursor: pointer;
     }
+
+    .search-wrap {
+      max-width: 720px;
+      margin: 10px auto 0;
+    }
+
+    .search-input {
+      width: 100%;
+      background: var(--input-bg);
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.88rem;
+      color: var(--text);
+      outline: none;
+    }
+    .search-input::placeholder { color: var(--muted); }
+    .search-input:focus { border-color: var(--accent); background: var(--surface); }
+
     .pills {
       max-width: 720px;
       margin: 10px auto 0;
       display: flex;
-      gap: 8px;
+      gap: 7px;
       overflow-x: auto;
-      padding-bottom: 4px;
+      padding-bottom: 2px;
       scrollbar-width: none;
     }
     .pills::-webkit-scrollbar { display: none; }
+
     .pill {
       flex: 0 0 auto;
-      background: #fff;
+      background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text);
       border-radius: 999px;
@@ -77,12 +185,14 @@
       font-size: 0.78rem;
       font-weight: 600;
       cursor: pointer;
+      transition: all 0.15s ease;
     }
     .pill.active {
       background: var(--accent);
-      color: #fff;
+      color: var(--accent-text);
       border-color: var(--accent);
     }
+
     main {
       max-width: 720px;
       margin: 16px auto 0;
@@ -91,90 +201,141 @@
       flex-direction: column;
       gap: 14px;
     }
+
     .gold-banner {
       background: var(--gold-bg);
       border: 1px solid var(--gold-border);
-      border-radius: 14px;
-      padding: 14px 16px;
+      border-radius: 16px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
     }
     .gold-title {
-      font-size: 0.85rem;
+      font-size: 0.78rem;
       font-weight: 800;
-      color: #854d0e;
+      color: var(--gold-title);
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
       margin-bottom: 8px;
     }
-    .gold-banner ul { list-style: none; display: flex; flex-direction: column; gap: 4px; }
-    .gold-banner li { font-size: 0.92rem; font-weight: 600; color: #422006; }
+    .gold-banner ul { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+    .gold-banner li { font-size: 0.92rem; font-weight: 600; color: var(--gold-text); }
+
     .card {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 16px;
       padding: 16px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      box-shadow: var(--shadow);
+      transition: transform 0.12s ease;
     }
+    .card:active { transform: scale(0.99); }
+
     .card-meta {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
+      gap: 8px;
     }
+    .meta-left { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
     .cat {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      color: #0369a1;
-      background: #e0f2fe;
       padding: 3px 8px;
       border-radius: 6px;
     }
+    .cat-tn-pol { color: #7e22ce; background: #f3e8ff; }
+    .cat-tn-biz { color: #0f766e; background: #ccfbf1; }
+    .cat-karur { color: #b45309; background: #fef3c7; }
+    .cat-in-biz { color: #0369a1; background: #e0f2fe; }
+    .cat-w-biz { color: #4338ca; background: #e0e7ff; }
+    .cat-in-pol { color: #be123c; background: #ffe4e6; }
+    .cat-epl { color: #15803d; background: #dcfce7; }
+    .cat-default { color: #0369a1; background: #e0f2fe; }
+
+    [data-theme="dark"] .cat-tn-pol { color: #d8b4fe; background: #3b0764; }
+    [data-theme="dark"] .cat-tn-biz { color: #5eead4; background: #134e4a; }
+    [data-theme="dark"] .cat-karur { color: #fcd34d; background: #451a03; }
+    [data-theme="dark"] .cat-in-biz { color: #7dd3fc; background: #0c4a6e; }
+    [data-theme="dark"] .cat-w-biz { color: #a5b4fc; background: #1e1b4b; }
+    [data-theme="dark"] .cat-in-pol { color: #fda4af; background: #4c0519; }
+    [data-theme="dark"] .cat-epl { color: #86efac; background: #14532d; }
+
     .score {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
-      color: #166534;
-      background: #dcfce7;
+      color: var(--score-text);
+      background: var(--score-bg);
       padding: 3px 8px;
       border-radius: 6px;
     }
+
+    .bookmark-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .bookmark-btn.saved {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: #b45309;
+    }
+    [data-theme="dark"] .bookmark-btn.saved {
+      background: #451a03;
+      border-color: #d97706;
+      color: #fcd34d;
+    }
+
     .card h2 {
-      font-size: 1.02rem;
-      line-height: 1.35;
+      font-size: 1.03rem;
+      font-weight: 700;
+      line-height: 1.38;
       margin-bottom: 10px;
     }
     .card h2 a { color: var(--text); text-decoration: none; }
     .card h2 a:hover { text-decoration: underline; }
+
     .card ul {
       padding-left: 18px;
       display: flex;
       flex-direction: column;
       gap: 6px;
-      color: #334155;
+      color: var(--text-secondary);
       font-size: 0.9rem;
-      line-height: 1.45;
+      line-height: 1.48;
     }
+
     .empty {
       text-align: center;
       color: var(--muted);
-      padding: 40px 16px;
+      padding: 44px 16px;
       font-size: 0.95rem;
     }
+
     .modal-backdrop {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.5);
+      background: rgba(15, 23, 42, 0.55);
       z-index: 50;
       align-items: flex-end;
       justify-content: center;
     }
     .modal-backdrop.open { display: flex; }
     .modal {
-      background: #fff;
+      background: var(--surface);
+      color: var(--text);
       width: 100%;
       max-width: 480px;
-      border-radius: 18px 18px 0 0;
+      border-radius: 20px 20px 0 0;
       padding: 20px;
       max-height: 80vh;
       overflow-y: auto;
@@ -185,7 +346,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 10px 0;
+      padding: 11px 0;
       border-bottom: 1px solid var(--border);
       font-size: 0.92rem;
       font-weight: 500;
@@ -198,7 +359,7 @@
     }
     .btn-save {
       background: var(--accent);
-      color: #fff;
+      color: var(--accent-text);
       border: none;
       border-radius: 10px;
       padding: 9px 18px;
@@ -211,10 +372,20 @@
   <header>
     <div class="header-top">
       <div>
-        <h1>My Brief</h1>
+        <div class="brand-row">
+          <span class="sky-icon" id="skyIcon"></span>
+          <h1>My Brief</h1>
+          <span class="edition-badge" id="editionBadge">Day</span>
+        </div>
         <div class="updated" id="updated">Loading...</div>
       </div>
-      <button class="customize-btn" id="openCustomize">Customize</button>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" title="Switch Day / Evening theme"></button>
+        <button class="customize-btn" id="openCustomize">Customize</button>
+      </div>
+    </div>
+    <div class="search-wrap">
+      <input type="search" class="search-input" id="searchInput" placeholder="Search headlines or topics..." />
     </div>
     <div class="pills" id="pills"></div>
   </header>
@@ -234,18 +405,100 @@
 
   <script>
     const STORAGE_KEY = "my_brief_hidden_cats";
+    const SAVED_KEY = "my_brief_saved_cards";
+
+    // Cute tiny SVG illustrations for Day (sun) and Evening (moon + stars)
+    const SUN_SVG = `
+      <svg viewBox="0 0 32 32" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="16" cy="16" r="7" fill="#f59e0b" />
+        <g stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round">
+          <line x1="16" y1="3" x2="16" y2="6" />
+          <line x1="16" y1="26" x2="16" y2="29" />
+          <line x1="3" y1="16" x2="6" y2="16" />
+          <line x1="26" y1="16" x2="29" y2="16" />
+          <line x1="6.8" y1="6.8" x2="8.9" y2="8.9" />
+          <line x1="23.1" y1="23.1" x2="25.2" y2="25.2" />
+          <line x1="25.2" y1="6.8" x2="23.1" y2="8.9" />
+          <line x1="8.9" y1="23.1" x2="6.8" y2="25.2" />
+        </g>
+      </svg>`;
+
+    const MOON_SVG = `
+      <svg viewBox="0 0 32 32" width="24" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M23.5 19.8A9 9 0 0 1 12.2 8.5a9.01 9.01 0 1 0 11.3 11.3Z" fill="#fde047" />
+        <circle cx="22.5" cy="8.5" r="1.4" fill="#93c5fd" />
+        <circle cx="25.8" cy="13.2" r="1" fill="#fde047" />
+      </svg>`;
+
     let allCards = [];
     let allCategories = [];
     let activeCategory = "All";
+    let searchQuery = "";
     let hiddenCats = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+    let savedCards = JSON.parse(localStorage.getItem(SAVED_KEY) || "[]");
+
+    // Auto-select theme by time of day: 6 AM–5:59 PM = Beige Day, 6 PM–5:59 AM = Dark Blue Evening
+    function getAutoTheme() {
+      const hour = new Date().getHours();
+      return (hour >= 6 && hour < 18) ? "light" : "dark";
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      const isDark = theme === "dark";
+      document.getElementById("skyIcon").innerHTML = isDark ? MOON_SVG : SUN_SVG;
+      document.getElementById("editionBadge").textContent = isDark ? "Evening Brief" : "Morning Brief";
+      document.getElementById("themeToggle").innerHTML = isDark
+        ? SUN_SVG.replace(/width="24" height="24"/, 'width="18" height="18"')
+        : MOON_SVG.replace(/width="24" height="24"/, 'width="18" height="18"');
+      document.getElementById("themeColorMeta").setAttribute("content", isDark ? "#0b1628" : "#f5efe6");
+    }
+
+    // Always start with the right Day/Evening briefing look for the current time
+    applyTheme(getAutoTheme());
+
+    document.getElementById("themeToggle").onclick = () => {
+      const current = document.documentElement.getAttribute("data-theme");
+      applyTheme(current === "dark" ? "light" : "dark");
+    };
+
+    function getCatClass(cat) {
+      const map = {
+        "Tamil Nadu Politics": "cat-tn-pol",
+        "Tamil Nadu Business": "cat-tn-biz",
+        "Karur News": "cat-karur",
+        "India Business": "cat-in-biz",
+        "World Business": "cat-w-biz",
+        "Indian Politics": "cat-in-pol",
+        "Premier League": "cat-epl"
+      };
+      return map[cat] || "cat-default";
+    }
+
+    function isSaved(link) {
+      return savedCards.some(c => c.link === link);
+    }
+
+    function toggleSave(link) {
+      if (isSaved(link)) {
+        savedCards = savedCards.filter(c => c.link !== link);
+      } else {
+        const card = allCards.find(c => c.link === link);
+        if (card) savedCards.unshift(card);
+      }
+      localStorage.setItem(SAVED_KEY, JSON.stringify(savedCards));
+      renderPills();
+      renderFeed();
+    }
 
     function renderPills() {
       const container = document.getElementById("pills");
       const visibleCats = allCategories.filter(c => c !== "Gold Price Karur" && !hiddenCats.has(c));
-      const pills = ["All", ...visibleCats];
-      container.innerHTML = pills.map(cat =>
-        `<button class="pill ${activeCategory === cat ? "active" : ""}" data-cat="${cat}">${cat}</button>`
-      ).join("");
+      const pills = ["All", ...visibleCats, `Saved (${savedCards.length})`];
+      container.innerHTML = pills.map(cat => {
+        const key = cat.startsWith("Saved (") ? "Saved" : cat;
+        return `<button class="pill ${activeCategory === key ? "active" : ""}" data-cat="${key}">${cat}</button>`;
+      }).join("");
       container.querySelectorAll(".pill").forEach(btn => {
         btn.onclick = () => {
           activeCategory = btn.dataset.cat;
@@ -260,7 +513,7 @@
       const gold = allCards.find(c => c.category === "Gold Price Karur");
       let html = "";
 
-      if (gold && !hiddenCats.has("Gold Price Karur") && activeCategory === "All") {
+      if (gold && !hiddenCats.has("Gold Price Karur") && activeCategory === "All" && !searchQuery) {
         html += `
           <section class="gold-banner">
             <div class="gold-title">Gold Rate Today — Karur (1g)</div>
@@ -269,30 +522,59 @@
         `;
       }
 
-      const stories = allCards.filter(c => {
-        if (c.category === "Gold Price Karur") return false;
-        if (hiddenCats.has(c.category)) return false;
-        if (activeCategory !== "All" && c.category !== activeCategory) return false;
+      const sourceList = activeCategory === "Saved" ? savedCards : allCards;
+      const q = searchQuery.toLowerCase();
+
+      const stories = sourceList.filter(c => {
+        if (activeCategory !== "Saved") {
+          if (c.category === "Gold Price Karur") return false;
+          if (hiddenCats.has(c.category)) return false;
+          if (activeCategory !== "All" && c.category !== activeCategory) return false;
+        }
+        if (q) {
+          const text = `${c.title} ${c.category} ${(c.bullets || []).join(" ")}`.toLowerCase();
+          if (!text.includes(q)) return false;
+        }
         return true;
       });
 
       if (!stories.length) {
-        html += `<div class="empty">No stories match this filter yet.</div>`;
+        html += `<div class="empty">${
+          activeCategory === "Saved"
+            ? "No saved articles yet. Tap Save on any story to keep it here."
+            : "No stories match this filter yet."
+        }</div>`;
       } else {
-        html += stories.map(c => `
-          <article class="card">
-            <div class="card-meta">
-              <span class="cat">${c.category}</span>
-              ${c.score ? `<span class="score">${c.score}/10</span>` : ""}
-            </div>
-            <h2><a href="${c.link}" target="_blank" rel="noopener">${c.title}</a></h2>
-            <ul>${(c.bullets || []).map(b => `<li>${b}</li>`).join("")}</ul>
-          </article>
-        `).join("");
+        html += stories.map(c => {
+          const saved = isSaved(c.link);
+          return `
+            <article class="card">
+              <div class="card-meta">
+                <div class="meta-left">
+                  <span class="cat ${getCatClass(c.category)}">${c.category}</span>
+                  ${c.score ? `<span class="score">${c.score}/10</span>` : ""}
+                </div>
+                <button class="bookmark-btn ${saved ? "saved" : ""}" data-link="${encodeURIComponent(c.link)}">
+                  ${saved ? "★ Saved" : "☆ Save"}
+                </button>
+              </div>
+              <h2><a href="${c.link}" target="_blank" rel="noopener">${c.title}</a></h2>
+              <ul>${(c.bullets || []).map(b => `<li>${b}</li>`).join("")}</ul>
+            </article>
+          `;
+        }).join("");
       }
 
       feed.innerHTML = html;
+      feed.querySelectorAll(".bookmark-btn").forEach(btn => {
+        btn.onclick = () => toggleSave(decodeURIComponent(btn.dataset.link));
+      });
     }
+
+    document.getElementById("searchInput").oninput = (e) => {
+      searchQuery = e.target.value.trim();
+      renderFeed();
+    };
 
     function openModal() {
       const list = document.getElementById("toggleList");
@@ -312,7 +594,9 @@
         if (!cb.checked) hiddenCats.add(cb.dataset.cat);
       });
       localStorage.setItem(STORAGE_KEY, JSON.stringify([...hiddenCats]));
-      if (activeCategory !== "All" && hiddenCats.has(activeCategory)) activeCategory = "All";
+      if (activeCategory !== "All" && activeCategory !== "Saved" && hiddenCats.has(activeCategory)) {
+        activeCategory = "All";
+      }
       document.getElementById("modalBackdrop").classList.remove("open");
       renderPills();
       renderFeed();
