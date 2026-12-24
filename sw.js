@@ -1,4 +1,4 @@
-const CACHE_NAME = "my-brief-v1";
+const CACHE_NAME = "my-brief-v4";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -7,7 +7,6 @@ const APP_SHELL = [
   "./icon-512.png"
 ];
 
-// 1. Install: pre-cache the app shell
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL))
@@ -15,7 +14,6 @@ self.addEventListener("install", (event) => {
   self.skipWaiting();
 });
 
-// 2. Activate: clean up any old caches when you bump CACHE_NAME
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
@@ -27,14 +25,10 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
-// 3. Fetch: Network-First for news.json, Cache-First for everything else
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
-
-  // Only handle same-origin GET requests
   if (event.request.method !== "GET" || url.origin !== location.origin) return;
 
-  // Network-first for live news data
   if (url.pathname.endsWith("news.json")) {
     event.respondWith(
       fetch(event.request)
@@ -48,10 +42,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Cache-first for the app shell (instant loading)
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      return cached || fetch(event.request);
-    })
+    caches.match(event.request).then((cached) => cached || fetch(event.request))
   );
 });
