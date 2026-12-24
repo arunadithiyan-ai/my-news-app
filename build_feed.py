@@ -1,3 +1,4 @@
+import calendar
 import json
 import os
 import re
@@ -328,7 +329,7 @@ for category, urls in FEEDS.items():
         for entry in feed.entries[:6]:
             if hasattr(entry, "published_parsed") and entry.published_parsed:
                 pub_date = datetime.fromtimestamp(
-                    time.mktime(entry.published_parsed), tz=ZoneInfo("UTC")
+                    calendar.timegm(entry.published_parsed), tz=ZoneInfo("UTC")
                 ).astimezone(IST)
                 if pub_date < CUTOFF:
                     continue
