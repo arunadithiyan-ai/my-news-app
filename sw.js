@@ -1,4 +1,4 @@
-const CACHE_NAME = "my-brief-v11";
+const CACHE_NAME = "my-brief-v12";
 const APP_SHELL = [
   "./",
   "./index.html",
