@@ -2,10 +2,16 @@ import json
 import os
 import re
 import time
-import feedparser
-import trafilatura
-import requests
 from datetime import datetime, timedelta
+from difflib import SequenceMatcher
+from zoneinfo import ZoneInfo
+
+import feedparser
+import requests
+import trafilatura
+
+IST = ZoneInfo("Asia/Kolkata")
+NOW = datetime.now(IST)
 
 GOLD_URL = "https://www.goodreturns.in/gold-rates/karur.html"
 BROWSER_HEADERS = {
@@ -21,8 +27,10 @@ NEWS_FILE = "news.json"
 MAX_SEEN = 500
 MAX_PER_CATEGORY = 5
 BREAKING_SCORE = 9
-CUTOFF = datetime.now() - timedelta(hours=14)
-API_DELAY_SECONDS = 2.5
+CUTOFF = NOW - timedelta(hours=14)
+API_DELAY_SECONDS = 2.0
+RSS_TIMEOUT = 12
+SIMILARITY_THRESHOLD = 0.65
 
 FEEDS = {
     "Karur News": [
@@ -65,35 +73,65 @@ MIN_SCORE = {
     "Premier League": 5,
 }
 
-def load_seen():
-    if os.path.exists(SEEN_FILE):
+
+def load_json(path, default):
+    if os.path.exists(path):
         try:
-            with open(SEEN_FILE, "r") as f:
+            with open(path, "r") as f:
                 return json.load(f)
         except Exception:
-            return []
-    return []
+            return default
+    return default
+
 
 def save_seen(seen_list):
     with open(SEEN_FILE, "w") as f:
         json.dump(seen_list[-MAX_SEEN:], f, indent=2)
 
+
+def is_similar_title(new_title, seen_titles, threshold=SIMILARITY_THRESHOLD):
+    clean_new = new_title.lower().strip()
+    for t in seen_titles:
+        if SequenceMatcher(None, clean_new, t.lower().strip()).ratio() >= threshold:
+            return True
+    return False
+
+
+def fetch_rss(url):
+    try:
+        res = requests.get(url, headers=BROWSER_HEADERS, timeout=RSS_TIMEOUT)
+        res.raise_for_status()
+        return feedparser.parse(res.content)
+    except Exception as e:
+        print(f"  -> RSS fetch failed ({url[:55]}...): {e}")
+        return None
+
+
 def ask_ollama(prompt, max_retries=3):
     api_key = os.environ.get("GEMINI_API_KEY")
     if api_key:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={api_key}"
+        url = (
+            f"https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{GEMINI_MODEL}:generateContent?key={api_key}"
+        )
         for attempt in range(max_retries):
             res = requests.post(
                 url,
                 json={
                     "contents": [{"parts": [{"text": prompt}]}],
-                    "generationConfig": {"responseMimeType": "application/json"},
+                    "generationConfig": {
+                        "responseMimeType": "application/json",
+                        "temperature": 0.2,
+                    },
                 },
                 timeout=60,
             )
             if res.status_code in (429, 503):
                 wait = 8 * (2 ** attempt)
-                print(f"    [rate/server {res.status_code}] waiting {wait}s before retry {attempt + 1}/{max_retries}...")
+                print(
+                    f"    [rate/server {res.status_code}] waiting {wait}s "
+                    f"before retry {attempt + 1}/{max_retries}..."
+                )
                 time.sleep(wait)
                 continue
             res.raise_for_status()
@@ -113,6 +151,15 @@ def ask_ollama(prompt, max_retries=3):
         timeout=90,
     )
     return json.loads(res.json()["response"])
+
+
+def get_previous_gold_card():
+    prev = load_json(NEWS_FILE, {})
+    for c in prev.get("cards", []):
+        if c.get("category") == "Gold Price Karur":
+            return c
+    return None
+
 
 def fetch_gold_card():
     print("\nFetching Gold Price Karur (direct from Goodreturns)...")
@@ -150,6 +197,7 @@ Text:
         "bullets": ai.get("bullets", [])[:3],
     }
 
+
 def score_and_summarize(category, title, text):
     prompt = f"""You are a strict Chief Editor for a personalized, zero-gossip news app.
 Score this article's importance from 1 to 10:
@@ -159,7 +207,7 @@ Score this article's importance from 1 to 10:
 - 1-3: Fluff, clickbait, gossip, horoscope, ads.
 
 Category: {category}
-Write 3 short, factual bullet points ONLY if score >= 4.
+Write 3 short, factual bullet points (max 18 words each) ONLY if score >= 4.
 CRITICAL: NEVER invent names, numbers, or facts not explicitly stated in the title or text.
 
 Reply ONLY with valid JSON:
@@ -174,6 +222,7 @@ Article:
 """
     return ask_ollama(prompt)
 
+
 def verify_numbers(bullets, source_text):
     normalized_source = source_text.replace(",", "")
     missing = []
@@ -182,6 +231,7 @@ def verify_numbers(bullets, source_text):
             if num not in normalized_source:
                 missing.append(num)
     return missing
+
 
 def verify_facts_with_ai(title, source_text, bullets):
     prompt = f"""You are a strict fact-checker. Compare the bullets against the source title and article text.
@@ -203,11 +253,15 @@ Bullets to verify:
 """
     return ask_ollama(prompt)
 
+
 def deduplicate_cards(cards):
     if len(cards) <= 1:
         return cards
     print("\nDeduplicating repeat stories across websites...")
-    items = [{"id": i, "category": c["category"], "title": c["title"]} for i, c in enumerate(cards)]
+    items = [
+        {"id": i, "category": c["category"], "title": c["title"]}
+        for i, c in enumerate(cards)
+    ]
     prompt = f"""Look at this list of news headlines. Some articles from different websites cover the EXACT SAME event.
 Group them by event and return ONLY the IDs to KEEP (pick the single best/clearest headline per event).
 Reply ONLY with valid JSON:
@@ -228,40 +282,73 @@ Headlines:
         print(f"  -> Dedup skipped ({e})")
         return cards
 
+
 # --- Main pipeline ---
-mode = f"Gemini API ({GEMINI_MODEL})" if os.environ.get("GEMINI_API_KEY") else "Ollama (local qwen3:8b)"
-print(f"Running with: {mode}")
+mode = (
+    f"Gemini API ({GEMINI_MODEL})"
+    if os.environ.get("GEMINI_API_KEY")
+    else "Ollama (local qwen3:8b)"
+)
+print(f"Running with: {mode} | IST: {NOW.strftime('%b %d, %Y %I:%M %p')}")
 
 gold_card = None
 try:
     gold_card = fetch_gold_card()
 except Exception as e:
-    print(f"  -> Error: {e}")
+    print(f"  -> Gold fetch error: {e}")
 
-seen_list = load_seen()
+if not gold_card:
+    gold_card = get_previous_gold_card()
+    if gold_card:
+        print("  -> Reused previous Gold Price Karur card.")
+
+seen_list = load_json(SEEN_FILE, [])
 seen_links = set(seen_list)
+seen_titles_run = []
 raw_cards = []
-stats = {"kept": 0, "skipped_score": 0, "rejected_nums": 0, "rejected_ai": 0, "errors": 0}
-now_iso = datetime.now().isoformat()
+stats = {
+    "kept": 0,
+    "skipped_score": 0,
+    "skipped_dup": 0,
+    "rejected_nums": 0,
+    "rejected_ai": 0,
+    "errors": 0,
+}
+now_iso = NOW.isoformat()
 
 for category, urls in FEEDS.items():
     print(f"\nFetching {category} from {len(urls)} source(s)...")
     threshold = MIN_SCORE.get(category, 5)
-    cat_kept = 0
 
     for url in urls:
-        feed = feedparser.parse(url)
+        feed = fetch_rss(url)
+        if not feed:
+            continue
+
         for entry in feed.entries[:6]:
             if hasattr(entry, "published_parsed") and entry.published_parsed:
-                pub_date = datetime.fromtimestamp(time.mktime(entry.published_parsed))
+                pub_date = datetime.fromtimestamp(
+                    time.mktime(entry.published_parsed), tz=ZoneInfo("UTC")
+                ).astimezone(IST)
                 if pub_date < CUTOFF:
                     continue
 
             if entry.link in seen_links:
                 continue
 
+            if is_similar_title(entry.title, seen_titles_run):
+                stats["skipped_dup"] += 1
+                print(f"  -> SKIP [pre-dedup]: {entry.title[:50]}")
+                continue
+
+            seen_titles_run.append(entry.title)
+
             downloaded = trafilatura.fetch_url(entry.link)
-            text = trafilatura.extract(downloaded, include_tables=True) if downloaded else ""
+            text = (
+                trafilatura.extract(downloaded, include_tables=True)
+                if downloaded
+                else ""
+            )
             if not text:
                 text = entry.get("summary", entry.title)
 
@@ -290,11 +377,13 @@ for category, urls in FEEDS.items():
                 check = verify_facts_with_ai(entry.title, text, bullets)
                 if not check.get("supported", True):
                     stats["rejected_ai"] += 1
-                    print(f"  -> REJECTED [fact-check: {check.get('reason', '')}]: {entry.title[:45]}")
+                    print(
+                        f"  -> REJECTED [fact-check: {check.get('reason', '')}]: "
+                        f"{entry.title[:45]}"
+                    )
                     continue
 
                 stats["kept"] += 1
-                cat_kept += 1
                 raw_cards.append({
                     "category": category,
                     "title": entry.title,
@@ -328,11 +417,13 @@ for cat, items in by_cat.items():
     cat_counts[cat] = len(kept)
     balanced_cards.extend(kept)
 
-balanced_cards.sort(key=lambda c: (c.get("score", 0), c.get("saved_at", "")), reverse=True)
+balanced_cards.sort(
+    key=lambda c: (c.get("score", 0), c.get("saved_at", "")), reverse=True
+)
 final_cards = ([gold_card] if gold_card else []) + balanced_cards
 
 output = {
-    "updated_at": datetime.now().strftime("%b %d, %Y at %I:%M %p"),
+    "updated_at": NOW.strftime("%b %d, %Y at %I:%M %p IST"),
     "cards": final_cards,
 }
 
@@ -341,6 +432,7 @@ with open(NEWS_FILE, "w") as f:
 
 print("\n--- Run Summary ---")
 print(f"New verified & kept:    {stats['kept']}")
+print(f"Skipped (pre-dedup):    {stats['skipped_dup']}")
 print(f"Skipped (low score):    {stats['skipped_score']}")
 print(f"Rejected (bad numbers): {stats['rejected_nums']}")
 print(f"Rejected (fact-check):  {stats['rejected_ai']}")
