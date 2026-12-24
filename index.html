@@ -572,6 +572,7 @@
     const SAVED_KEY = "my_brief_saved_cards";
     const READ_KEY = "my_brief_read_links";
     const COMPACT_KEY = "my_brief_compact";
+    const NEWS_CACHE_KEY = "my_brief_cached_news";
 
     const DEFAULT_OPTIONAL_HIDDEN = [
       "Karnataka News",
@@ -897,21 +898,39 @@
       if (e.target.id === "aboutBackdrop") e.target.classList.remove("open");
     };
 
+    function applyNewsData(data, isOffline = false) {
+      updatedAtText = data.updated_at || "recently";
+      goldByCity = data.gold_by_city || {};
+      allCards = data.cards || [];
+      allCategories = data.available_categories || [...new Set(allCards.map(c => c.category))];
+      if (!goldByCity[selectedCity] && Object.keys(goldByCity).length) {
+        selectedCity = Object.keys(goldByCity)[0];
+      }
+      renderPills();
+      renderFeed();
+      if (isOffline) {
+        document.getElementById("updated").textContent =
+          `Offline · Showing saved brief from ${updatedAtText}`;
+      }
+    }
+
     fetch("news.json?t=" + Date.now())
-      .then(r => r.json())
+      .then(r => {
+        if (!r.ok) throw new Error("Network error");
+        return r.json();
+      })
       .then(data => {
-        updatedAtText = data.updated_at || "recently";
-        goldByCity = data.gold_by_city || {};
-        allCards = data.cards || [];
-        allCategories = data.available_categories || [...new Set(allCards.map(c => c.category))];
-        if (!goldByCity[selectedCity] && Object.keys(goldByCity).length) {
-          selectedCity = Object.keys(goldByCity)[0];
-        }
-        renderPills();
-        renderFeed();
+        localStorage.setItem(NEWS_CACHE_KEY, JSON.stringify(data));
+        applyNewsData(data, false);
       })
       .catch(() => {
-        document.getElementById("updated").textContent = "Could not load news.json";
+        const cached = localStorage.getItem(NEWS_CACHE_KEY);
+        if (cached) {
+          applyNewsData(JSON.parse(cached), true);
+        } else {
+          document.getElementById("updated").textContent =
+            "Offline — open once with internet to save your brief.";
+        }
       });
 
     if ("serviceWorker" in navigator) {
