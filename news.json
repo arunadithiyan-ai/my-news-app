@@ -1,296 +1,440 @@
 {
-  "updated_at": "Dec 24, 2026 at 02:29 PM",
-  "cards": [
-    {
-      "category": "Gold Price Karur",
-      "title": "Gold Rate Today in Karur (1g)",
+  "updated_at": "Dec 24, 2026 at 10:13 PM IST",
+  "gold_by_city": {
+    "Karur": {
+      "title": "Gold Rate Today \u2014 Karur (1g)",
       "link": "https://www.goodreturns.in/gold-rates/karur.html",
-      "score": 10,
       "bullets": [
         "24K: \u20b912,698/g (increased by \u20b987 vs yesterday)",
         "22K: \u20b911,640/g (increased by \u20b980 vs yesterday)",
         "18K: \u20b99,525/g (increased by \u20b965 vs yesterday)"
       ]
     },
+    "Chennai": {
+      "title": "Gold Rate Today \u2014 Chennai (1g)",
+      "link": "https://www.goodreturns.in/gold-rates/chennai.html",
+      "bullets": [
+        "24K: \u20b912,698/g (increased by \u20b987 vs yesterday)",
+        "22K: \u20b911,640/g (increased by \u20b980 vs yesterday)",
+        "18K: \u20b99,525/g (increased by \u20b965 vs yesterday)"
+      ]
+    },
+    "Coimbatore": {
+      "title": "Gold Rate Today \u2014 Coimbatore (1g)",
+      "link": "https://www.goodreturns.in/gold-rates/coimbatore.html",
+      "bullets": [
+        "24K: \u20b912,698/g (increased by \u20b987 vs yesterday)",
+        "22K: \u20b911,640/g (increased by \u20b980 vs yesterday)",
+        "18K: \u20b99,525/g (increased by \u20b965 vs yesterday)"
+      ]
+    },
+    "Bengaluru": {
+      "title": "Gold Rate Today \u2014 Bengaluru (1g)",
+      "link": "https://www.goodreturns.in/gold-rates/bangalore.html",
+      "bullets": [
+        "24K: \u20b912,698/g (increased by \u20b987 vs yesterday)",
+        "22K: \u20b911,640/g (increased by \u20b980 vs yesterday)",
+        "18K: \u20b99,524/g (increased by \u20b966 vs yesterday)"
+      ]
+    },
+    "Mysuru": {
+      "title": "Gold Rate Today \u2014 Mysuru (1g)",
+      "link": "https://www.goodreturns.in/gold-rates/mysore.html",
+      "bullets": [
+        "24K: \u20b912,698/g (increased by \u20b987 vs yesterday)",
+        "22K: \u20b911,640/g (increased by \u20b980 vs yesterday)",
+        "18K: \u20b99,524/g (increased by \u20b966 vs yesterday)"
+      ]
+    },
+    "Mumbai": {
+      "title": "Gold Rate Today \u2014 Mumbai (1g)",
+      "link": "https://www.goodreturns.in/gold-rates/mumbai.html",
+      "bullets": [
+        "24K: \u20b912,698/g (increased by \u20b987 vs yesterday)",
+        "22K: \u20b911,640/g (increased by \u20b980 vs yesterday)",
+        "18K: \u20b99,524/g (increased by \u20b966 vs yesterday)"
+      ]
+    }
+  },
+  "available_categories": [
+    "Wars & Conflicts",
+    "Karur News",
+    "Tamil Nadu Business",
+    "Tamil Nadu Politics",
+    "India Business",
+    "World Business",
+    "Indian Politics",
+    "Premier League",
+    "Karnataka News",
+    "Mysuru News",
+    "Coorg News",
+    "Tech & AI",
+    "Startups",
+    "Cricket"
+  ],
+  "cards": [
     {
-      "category": "World Business",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in \u00a330bn takeover",
-      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "category": "Wars & Conflicts",
+      "title": "Ukraine live: Christmas ceasefire begins after \u2018six waves of Russian missile attacks\u2019 - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEE3cVBkTzEwR1hXZndfYWxRREdISENoeEEydHU0U1dESXFmR3YzQ3FjdE9ReDdVeUlqQWlYSjVnWW12UzdzNFBNeUhGcG9McVM1aEVCVUFoeURudU5fNHdSeU1abHoxUDZvMTdzU3QtQ2dRSlg4blZfWVlXRTU5eU8wT2hlam5oUXJYUDVzcUJMWmItZE95cUtXbHZHTy1zdG0yNFZrdDkzbEN0OW5aS0NqMVBGbWk1Wm1OUFlWcEQ0OGJCVGNDMi13?oc=5",
       "score": 9,
       "bullets": [
-        "Imperial Brands is minded to accept a \u00a330bn takeover offer from a US and Japanese consortium.",
-        "The \u00a340 per share bid comes from Altria and Japan Tobacco after four previous offers were rejected.",
-        "A final decision on the potential deal will be made by 15 January."
+        "A Christmas ceasefire has officially begun in the ongoing conflict.",
+        "The truce follows what has been described as six waves of Russian missile attacks."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "India Business",
+      "title": "Centre floats consulation paper on \u201cOnline Safety\u201d",
+      "link": "https://www.thehindubusinessline.com/news/centre-floats-consulation-paper-on-online-safety/article71853686.ece",
+      "score": 9,
+      "bullets": [
+        "The Centre released a consultation paper on online safety to make platforms accountable for harmful content.",
+        "Proposed rules mandate labelling AI content, disclosing bot accounts, and offering opt-outs from recommendation services.",
+        "The Ministry set January 31, 2027, as the deadline for submitting comments on the consultation paper."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "India Business",
+      "title": "Centre\u2019s fiscal deficit widens on higher subsidy spending in H1 FY27: RBI",
+      "link": "https://www.thehindubusinessline.com/money-and-banking/centres-fiscal-deficit-widens-on-higher-subsidy-spending-in-h1-fy27-rbi/article71853805.ece",
+      "score": 9,
+      "bullets": [
+        "The Reserve Bank of India reported that the Union government's fiscal deficit widened in the first half of FY27.",
+        "Higher subsidy spending and increased revenue expenditure drove the wider fiscal deficit during H1 FY27.",
+        "Capital expenditure continued to grow at a double-digit rate, reflecting a continued focus on infrastructure-led growth."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Wars & Conflicts",
+      "title": "What\u2019s an FP-7, Ukraine\u2019s first locally produced ballistic missile? - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGlIVi1oNkthS0VRTVBLYjUxd0c2a1hvY2VzeUNJUi1ZMlZ0VDhNNnIzNGFqTy1kODA1T1gwaERDTXpDa3FwRnd2dHF5VEZ3akJTU0lRY1ZOMnY0WUEtSzBiWVVZc0djZmt3MktvUUJBX3VLajVHYmZTTEliTV9acDNkcElGci1OV0ZsVmhaTS1weVJBVng5NDl6NW5QUFI5dEhibHhicnBnNU9ucXBF0gG0AUFVX3lxTE5qYWZuSDZIMDE3NlNIZnlvUk5VMkoyc0MyTVBnaFV5R3NKeEhDZDJmVUJIdEUtYzBNUE9BSWFnWVBMSjBucVNrUnNLN2V5VnZaRkVPMkhLNjZuNW1RZjNGN1ZJaU84aGRDSW5yTWVydzJwbkMzWVdGbHEzR1RScVJXa0Q3Ylhwc1dWRHBTWGFvTjh3UmFsTWgwaVphMGpPOGVxX0UyUTN0QmFxSE5IWHdUdjJEZw?oc=5",
+      "score": 8,
+      "bullets": [
+        "Ukraine has developed the FP-7, its first locally produced ballistic missile.",
+        "Al Jazeera reports on the specifics of this new domestic military capability."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "India Business",
+      "title": "Shapoorji Pallonji repays \u20b91,800 crore debt using fresh bond proceeds",
+      "link": "https://www.thehindubusinessline.com/companies/shapoorji-pallonji-repays-1800-crore-debt-using-fresh-bond-proceeds/article71853048.ece",
+      "score": 8,
+      "bullets": [
+        "Shapoorji Pallonji Group repaid \u20b91,800 crore of debt using proceeds from a \u20b93,600 crore bond sale.",
+        "Group company Eqyizen Investment raised the funds through a tap issuance of non-convertible debentures.",
+        "The repayment helps ease pressures as the conglomerate seeks liquidity from its Tata Sons stake."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "India Business",
+      "title": "India\u2019s GCC boom could face uncertainty as US reviews corporate offshoring",
+      "link": "https://www.thehindubusinessline.com/news/world/us-turns-spotlight-on-overseas-gccs-weighs-offshoring-curbs/article71852043.ece",
+      "score": 8,
+      "bullets": [
+        "The US administration is reviewing the economic impact of offshore white-collar jobs and Global Capability Centres.",
+        "President Donald Trump ordered a 45-day assessment and a 90-day federal procurement review regarding offshoring.",
+        "Industry experts warn potential restrictions could impact future Greenfield GCC setups and expansions in India."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Tech & AI",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "score": 8,
+      "bullets": [
+        "SpaceX confirmed it imposed speed limits on internet satellite services in Ukraine in October over drone warfare.",
+        "SpaceX alleged Kyiv violated contract terms by using services for unauthorized drone warfare.",
+        "Restrictions remain in place in Ukrainian territories occupied by Russia to prevent offensive operations."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Startups",
+      "title": "India\u2019s startup funding illusion: $11.9 billion raised, but funding rounds plunge 38% - ET Edge Insights",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSmpLMW5qbGFrY1Nldi1hSkdrZm1FVjhROHlGRklvaVpvNUE1MWtTMUN3S0huZmVMdDJqY3Nxc2NrN3lUaVBPSUxJRm85dkhPa0FMTktVNlg1UGw4bW4wczRzWGw3VHhCblpjWElVUTBrM3BCNXFxcDMwN1N1ajdBY2JZbWdONDF2ZGplNXRNSVNkTDJYUmVZR1hlS0hNRWo2WkpxSWNma0tTVzc3LW5PQ19wZmVYc0pKTmpBS3RYMThXQjNkUUE?oc=5",
+      "score": 8,
+      "bullets": [
+        "India's startups raised a total of $11.9 billion.",
+        "The number of funding rounds experienced a significant plunge of 38%.",
+        "The situation is described as a startup funding illusion."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Wars & Conflicts",
+      "title": "Kim\u2019s arms pipeline to Putin dries up as Ukraine war shifts - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR053QUl5Z0xFZm5wUnNGb1YzaGRydFhmbjdwdkZIZ1BMbUNIYU80UlB2SmVXQ1A4S254Yi1KQnhxOVgxeXpSd3ZkUUtiZUxZSjRrQ1ZaQVNjdW1ERV9lQVJoREFGbXY2dnJVWXNOVm4zeERWNmtKNHVTdUgyMjRVWWxhN2JxWHhwejlrdU5RSlgzUC04SDU1MdIBngFBVV95cUxQclZXcDdOdGRNOU1QcFdsazl1YjYyZjZYX2RIZzJ2aWh5QUJoSXktZF9HalFhYlZfdXlfMDlBY0dvUXNSQTl2ZjRuc19kOUg2b3g2em5PTEM5SWU5cnZFNjBQWldzUDM1WDN5a3FFT3d6Ym5BR2hXZkdJU0tFZXZYV3hhdVJzbkpmQXBPN2hlWWRlMzgyWDBFbjh6c2Fqdw?oc=5",
+      "score": 7,
+      "bullets": [
+        "Kim's arms pipeline to Putin is drying up as the Ukraine war shifts.",
+        "The report details changes in military supply dynamics related to the ongoing conflict."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Wars & Conflicts",
+      "title": "UAE residents' update: Middle East tensions, Oman tanker strikes and latest Saudi travel updates - Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmt6cVh0ZzlvU0JuR0RRVWtRM25Xa2ZtLTk5YnlEeF9FbGRTd3laTFJEVXhJMzh0Z2VTeE5UVlRhZ1ZITWthbnZXNkdPOHF6X2pzVnE5dVlGSXFLbHlpN2tHMXFINjFMOVVXczJ6SHNReEYtZkdjNDFzYVZuTWlDRXNiX1FFYVBMcE5yaXUzSmtzMlJETlFZOEwyWjRjQTd2MlZNVUYwUDVNR3Rra3NSajJTZTRyQTBlRjJ6ak1HRjY0WjhzZ3ZJejJxUlEtMWRlTWUw0gHmAUFVX3lxTFBxQ3AwUVZMNDl6bXNFT0FYNlRkXzJkSWh4ejhHZ3o3VlQydjRZX3MwaEhxcUlYV0Uzd05FSHlGZUt4ODBjdGRoZEt0dGVLVjcwczBWTE1rWDI1TkxScVA2S195WG9DX043Rm85ckZRb1d2LUVDM3pCZ2JBZHdScXpKeXVPdWFKNDFEYWd0R3gxZFNyT2lFV29vTXBxVm13WWl1dDc3VEUtc0RlUl9TbVZwc3R0eUZUWDRyNlF4LW84SHlsM25KVWthWWVUdHMtcVdia0tYQmdZUGF0LTVQYm9YT3VXRjhR?oc=5",
+      "score": 7,
+      "bullets": [
+        "UAE residents receive updates regarding ongoing Middle East tensions.",
+        "Reports cover recent tanker strikes in Oman.",
+        "New travel updates regarding Saudi Arabia are released."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
       "category": "Tamil Nadu Politics",
-      "title": "Tamil Nadu Cabinet takes up demand for separate state flag, proposal now with CM Vijay - ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYVpUdVNhZnNwR245WU1hR1pUbzI2d0EwN2p6MjhTU2NObTlIMFZMSlpQRmR6VzJRUmVNWE54RmJETkZxTDhteHotNGVwdmZ2SWhTZWczWVA5YUNiSUZfbVJ6M1U1OHpsSW1xbGt6T0RINlp1TzZxUlRPdGNXcVNRNXFVTmxjcG1pUmJURXlvMElycWJ4REUxUkVjZ2NzZ2xmSkFWcUJvM0RmeUtVU1B2dmJ0TEhlTWhzRDhiUm94WEXSAcYBQVVfeXFMUGZDT0J4VVpzM0I1RXlzcjV5enRCM0MyZ3Zqdk9xakVkbGJkM0lra09INzFzX2FnbFBEeWVsVXl6U1g0QXFhWlBCc29MbnZrdHViTERWVmFlVm1BeERmcjhKUXVHQkxjbnNIMXhiM3BZQzlRTkZ3TDZQLXBHLUJWcW9WbnNzb1FZeXBiNEJiRVpQWld4cjdWQ3hxZndTbkZGYnpqRW1pVDhjMXFYeTg4MXQzbERPYkdmQmhNdGhFdGwtWFlPb1N3?oc=5",
-      "score": 8,
+      "title": "Decapitated body of young woman found near graveyard in Coimbatore; city police launch a search for estranged boyfriend",
+      "link": "https://www.thehindu.com/news/cities/Coimbatore/decapitated-body-of-young-woman-found-near-graveyard-in-coimbatore-city-police-launch-a-search-for-estranged-boyfriend/article71853803.ece",
+      "score": 7,
       "bullets": [
-        "The Tamil Nadu Cabinet has taken up the demand for a separate state flag.",
-        "The proposal is now with Chief Minister Vijay."
+        "A young IT employee was found decapitated near a graveyard in Coimbatore city.",
+        "Police identified the victim as Swathi and suspect her estranged boyfriend, Sanjay, as the accused.",
+        "Seven police teams formed to apprehend the suspect and locate the missing head."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
       "category": "Tamil Nadu Politics",
-      "title": "Tamil Nadu CM Vijay to chair Cabinet meeting today ahead of Dec 28 all-party meeting on Mekedatu issue - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWEtoRloyang3aU1iam1NcWk3TTRvTzNGM3E1VTZlUXI0RG5SeVBDTTBsMVJfSFlwby15TUJIRkxfRHU1RDQ1WGlHcGN5Z01NcEJlLWhIS3BhMWhaLUZDaGlCTTg1eDN1NHhKUERKZHowMmZOaDE5YzE1SU0wZEZQdFhIREUyTHN4TWJXYXpRcTZBMTBUQjJQVS1Hb2hRa1JtZ3J0VDNtMmh4YXRtTzA0Z0RhMjVFaGs3eFlYaHZ1V01jSEd3V1RldTU4VlZWY2FWaWh6ODQ1ZU12RzlTZWUyM1FLNE1HSFdUT0NzY3dZakdrd2FTN1llTENzOA?oc=5",
-      "score": 8,
+      "title": "Four Tamil Nadu-based deep tech firms secure Centre\u2019s RDI funding support",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/four-tamil-nadu-based-deep-tech-firms-secure-centres-rdi-funding-support/article71853800.ece",
+      "score": 7,
       "bullets": [
-        "Tamil Nadu Chief Minister Vijay will chair a Cabinet meeting today.",
-        "The meeting is held ahead of the December 28 all-party meeting.",
-        "Discussions will focus on the Mekedatu issue."
+        "Four Tamil Nadu-based deep tech firms secured funding under the Centre's RDI initiative.",
+        "The TDB approved 23 projects worth \u20b91,214.33 crore under the second cohort of the RDI Fund.",
+        "Beneficiaries include XYMA Analytics, Big Bang Boom Solutions, Sthyr Energy, and Meine Electric."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Tamil Nadu Politics",
+      "title": "Customs officials seize 10 kg of cocaine in Thoothukudi; one detained",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/customs-officials-seize-10-kg-of-cocaine-in-thoothukudi-one-detained/article71851546.ece",
+      "score": 7,
+      "bullets": [
+        "Tiruchi Customs Central Intelligence Unit seized 10 kg of cocaine in Thoothukudi on Thursday.",
+        "The illicit drugs were found concealed beneath fishing nets during a search at Inigo Nagar.",
+        "One individual named S. Amaran was detained in connection with the smuggling attempt to Sri Lanka."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
       "category": "India Business",
-      "title": "OYO shares surge 16% to hit new high, gain 33% over IPOprice; a look at key growth drivers and risks",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/oyo-shares-surge-16-to-hit-new-high-gain-33-over-ipoprice-a-look-at-key-growth-drivers-and-risks/articleshow/137011144.cms",
-      "score": 8,
+      "title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+      "link": "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html",
+      "score": 7,
       "bullets": [
-        "PRISM shares surged 16% to hit a new high, trading 33% above its IPO upper price band.",
-        "The company initiated a Rs 2,500 crore debt prepayment utilizing proceeds from its Rs 3,350 crore IPO.",
-        "FY26 revenue from operations increased by 50% to Rs 9,358 crore, with the company reporting a profit of Rs 994 crore."
+        "The Bureau of Indian Standards denied certifying the AI-powered GoldSense device for gold purity testing.",
+        "Maker India Gold Metaverse stated its launch material only referred to an electronics registration.",
+        "BIS clarified the device holds a Compulsory Registration Scheme registration strictly as an electronic product."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
-      "category": "India Business",
-      "title": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms",
-      "score": 8,
+      "category": "Indian Politics",
+      "title": "\u2018Silent Revolution\u2019: Shamika Ravi says 33 per cent women\u2019s reservation could transform Indian politics - The Week",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMnNia2xiNlhPLU1oTVlfWko4U1JhWjItOTRRV0JUd2psb3BOZUxYNTJCM3hKQ09RRC1nMmpwN3YwS3lpTkJGX29lUUtxNFpGcXJTUkowRWN0c1FWZlVKSWs2bzg5XzlnLVBVVkVrWjZ4TGZMTzJmMGdSOXU3Q1o3azZyNjltbk0zMFVULVRGTU9HYTI2Z3JiMk1aTWlzNFczdm1pcm1ZbDJiRU1ER1dkaW5IemUycWN6NU5EdUNLbkZsQmZoeUxSRHZacXpnbXlmMk1ubmlqSGpGeFpJV2huaGR30gHnAUFVX3lxTE9YRDV5Qm9iQW9HMk5MNEZJcWZBZVU5aFNwcGVZbHYyNEU2TXA5WUgtbWcxZ1o2SUg3d1NxRGtVTHpCcGFmRmxjWTdpQkFfeW9hMDZzLThmS1MwWWlIT2RGMkZzb2IxcXE0bmo3aHVOc2JBS2R1YjJYVTN5VEF5MjM3VE5oUmkyU0hMRDJBV282UWZJOGh5emx2VGdTRVBqS0Y4Uy1neDhKcm1SUUYwdmV6QnVGU1NLZzRqQ0c1eGFTTXNFNXlhczhnWV9JbjBUYVRkMGtlUkduN0FEOEdfNTB1N3czRjdUWQ?oc=5",
+      "score": 7,
       "bullets": [
-        "Infosys shares fell over 2%, marking the second consecutive session of losses and slipping nearly 4% over the same period.",
-        "ICICI Securities estimates Infosys' Q3FY27 revenue growth at 0.2% QoQ in constant currency terms and a 140 basis point decline in EBIT margin.",
-        "Motilal Oswal has set a target price of Rs 1,300 for Infosys, while the company lowered its FY27 revenue growth guidance to 1-2% YoY in constant currency terms."
+        "Shamika Ravi described the 33 per cent women's reservation as a silent revolution.",
+        "She stated that this policy could transform Indian politics.",
+        "The remarks were highlighted in a report by The Week."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
-      "category": "India Business",
-      "title": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What\u2019s behind cautious stance?",
-      "link": "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html",
-      "score": 8,
+      "category": "Indian Politics",
+      "title": "Lalu\u2019s daughter Rohini echoes Rahul\u2019s \u2018traitor\u2019 remark",
+      "link": "https://www.thehindu.com/news/national/lalus-daughter-rohini-echoes-rahuls-traitor-remark/article71853036.ece",
+      "score": 7,
       "bullets": [
-        "Cyient DLM shares surged 124% in 2026 prior to the company's cautious outlook.",
-        "The firm trimmed its FY27 consolidated revenue growth outlook to 20-25% from 25-30% due to supply chain disruptions and raw material constraints.",
-        "Full-year EBITDA margin guidance was lowered to 7.5%-8.0% compared to the earlier range of 9% to 10%."
+        "Rohini Acharya backed Rahul Gandhi's 'traitor' remark against parties supporting the delimitation package.",
+        "Three RJD MPs voted in support of the Constitution Amendment Bill, causing friction with the Congress.",
+        "The Bihar Congress previously passed a resolution to end ties with the RJD following the cross-voting."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
-      "category": "India Business",
-      "title": "500% return in 5 years: BEL bags  \u20b91034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
-      "link": "https://www.livemint.com/market/stock-market-news/500-return-in-5-years-bel-bags-rs-1034-crore-order-in-less-than-2-weeks-buy-navratna-defence-psu-stock-target-price-11798118834522.html",
-      "score": 8,
+      "category": "Indian Politics",
+      "title": "Pollution may force Parliament\u2019s winter sessions out of Delhi: Congress MP Ajay Maken",
+      "link": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece",
+      "score": 7,
       "bullets": [
-        "Bharat Electronics Limited secured orders worth \u20b91,035 crore in less than two weeks.",
-        "Geojit Financial Services maintained a 'Buy' rating on the stock with a target price of \u20b9517 per share.",
-        "The defence PSU stock closed 2.60% lower at \u20b9412 per share on BSE."
+        "Congress MP Ajay Maken warned that worsening air pollution could force Parliament's winter sessions out of Delhi.",
+        "Maken cited CPCB data showing Delhi recorded only 63 days of good or satisfactory air quality.",
+        "MP Mukul Wasnik urged the Centre to release \u20b930,221 crore in drought relief for Maharashtra."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
-      "category": "India Business",
-      "title": "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
-      "link": "https://www.livemint.com/market/pulse-of-the-street-benchmarks-extend-weekly-losses-as-foreign-investors-turn-sellers-11798116195176.html",
-      "score": 8,
+      "category": "Indian Politics",
+      "title": "BJP launches campaign song for Uttar Pradesh Assembly elections",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/bjps-campaign-song-for-uttar-pradesh-focuses-on-law-and-order-and-zero-tolerance-for-crime/article71853502.ece",
+      "score": 7,
       "bullets": [
-        "The Nifty 50 and the Sensex fell nearly 1% each on Thursday, closing at 25,280.40 and 82,179.20, respectively.",
-        "FMCG and IT stocks dragged benchmarks lower for a second straight week.",
-        "Foreign investors turned net sellers while elevated crude prices and global yield pressures weighed on sentiment."
+        "The BJP launched a campaign song for the Uttar Pradesh Assembly polls focusing on law and order.",
+        "The 176-second song highlights development initiatives, women's benefits, and bulldozer action against the mafia.",
+        "The BJP is launching a 13-day Jan Ashirwad Yatra across the State covering all 403 Assembly seats."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "World Business",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "score": 8,
-      "bullets": [
-        "An Amsterdam District Court has ruled that Meta must immediately stop selling its smart glasses in the Netherlands due to insufficient privacy safeguards.",
-        "The court also banned Meta from using videos of people living in the Netherlands to train AI.",
-        "Meta stated it will appeal the interim decision."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "World Business",
-      "title": "Giant airship company goes into administration",
-      "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "score": 8,
-      "bullets": [
-        "Hybrid Air Vehicles (HAV), the company behind the world's largest hybrid aircraft, has gone into administration.",
-        "The firm stated it was unable to secure the necessary investment to take the Airlander into production.",
-        "Jeremy Karr and Simon Killick from Begbies Traynor were appointed as joint administrators."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
       "category": "Premier League",
-      "title": "Man Utd bottom of the Premier League at Christmas: A reverse Leicester where bad decisions made the impossible possible - Sky Sports",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSHFra21rLTBrY0xLc01RLTh6TkhES3N3b1c0bU5TaGxFTl9jWTY5WndMdzB5c2NHeFNyNUlCYVF4eTlsUHhOUmptSXI5VGpuN0EtQnotYjR2Z3RtdTRnUVhKX3lnclA3SWFTR3pQRkVpMWhQckUtVmpCeDJXSTZUSExIZFc2S3JYZWhHeDhBaGwzNnF4QS16N0hWb0hVOVRKbkxGdUpycnlpcGp1S2tzX24yUERZdXJ3ZFUyNnJBTVY2WjlZczNOMTVQaUNDUWxxdXR1dTF1VGxpUUhsUkN5Y3F4VUM0VWRLcm01REh4bnRUSVZRaE1jcEtWQQ?oc=5",
-      "score": 8,
-      "bullets": [
-        "Manchester United is at the bottom of the Premier League at Christmas.",
-        "The situation is described as a reverse Leicester resulting from bad decisions."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "Karur News",
-      "title": "Karur Vysya Bank opens new branch in Namakkal - The Covai Mail",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91YmtaX1M4d3R1OWpZallmNzNnTmJaYXRucmwyOWl0UzhZSmFXdThhMXdVU01wTjhKVG9QZ204VkEtbmdpWWY5azh1azNkQjB5T18tajB6OG11OG9kVjZCcjdMbmlvRGd1UDBaTXVfYWxCY1dhQjVB?oc=5",
+      "title": "Premier League Boxing Day schedule: How to watch every 2026 game - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXpNOFQ4MUNfb3Y2bDJMYk5kZTFrWnhlOXA4aDdtRGtIb3ZxaVE2OG9jbnlSMHBhenZGXy1GTlNpdlVxeWh0dHQ3Sm5jV1lkUWpuTlhEbTVHVGJRMGlzd3RXMzVnLXFnOXFITHYtYXMtdXBKSUZ1eHBGM0c4OUk1bEpTa0JJQVZtUGc?oc=5",
       "score": 7,
       "bullets": [
-        "Karur Vysya Bank has opened a new branch in Namakkal.",
-        "The expansion was reported by The Covai Mail."
+        "Yahoo published the Premier League Boxing Day schedule detailing how to watch every 2026 game.",
+        "The article provides broadcasting and viewing information for upcoming holiday fixtures."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Tech & AI",
+      "title": "How AI \u2018bad bots\u2019 are threatening public access to UK cultural archives - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEtNdm9wSjlXRjFqQ296bjR6aDFkUERZdDJFVWI3bHJ0RFJfSVhxUzBZTElHaHYycnQ4Rm9xR1ptLWJlMWM4YUUycmlfTF9fVFIzLVhhcjhHdWNOcE9UNnBKSUhLei03anYxSUlrbnJEMzZJRGowc0xlLXBldkVyekZJT2IzNVhYcXZRMjBxSDN3RExW?oc=5",
+      "score": 7,
+      "bullets": [
+        "AI bad bots are threatening public access to UK cultural archives.",
+        "The issue highlights growing concerns over automated web scraping and content access.",
+        "The report was published by The Guardian."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Tech & AI",
+      "title": "Sam Altman says AI is now smarter than people in key ways, urges a US superintelligence agency - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR3NkNWFlbnp6UTNld29nQWNXOWtiVU9kVWVwRXkzdUF5clo5c3JKX1RuTGZ5bllsMWNnMDB2MWVXcEJxYmhDOTBNLTVTRUxlRFJhSS00MDNfWjVVajdaclFaOWNaLUJwYzhLX2x1QnRzd2JmSmNLZ2ZUY0dkM1pYWDFTcGZZWWVZUWZhR2c3aFlQek1QVDdXcnd2WDMzNWFWMGY2VFZmV21fcUdGVFBCRWRkbm43QTF1MlRzX3Y2ZWJoTkdVbHF0ekk4dHVvemM1TFZhbkNERGfSAd8BQVVfeXFMTzAzSVlNMEVmNmJ1NGZ5U3ZPSjE4cUN6V19iTUFxbmFrOHRkVVJYcENWT3B6eWZHRUpJalN6RTFGNTlKOWVTVmk0dnRvR21zcEJUVmxMazNqd0pyWVFkZ3ZTb1ZVR2RnX01ZU0kxbUJpQ2dMVmtKbW9RVS1tcER3LWxBQzByWm5SZS1wOXoydDdyUkdpeS1CNGpTeHpHY0twRjFOUkpOZk5nY0YyRE9GZTd4SWgyOUtMaDRLSW9HNDJ3SVpwTGx1YWY0bm5YYnkwWEU3QjRjb2pnQUlTUlNjNA?oc=5",
+      "score": 7,
+      "bullets": [
+        "Sam Altman states that artificial intelligence is now smarter than people in key ways.",
+        "The OpenAI leader has urged the creation of a US superintelligence agency."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Startups",
+      "title": "Funding Wrap: Hocco, Traya, Bergner India raise big money - ET Entrepreneur",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVE1eVlXakhBQzJjREstNW92eHRIcVlTaS1PZVEySXJ2U29KT1p1Q1kyT3I0N2dycU9kMUJOSjVoYjdxUnlaLUFsRTFGWDFRUFRvMEc4ZTFndWZ4MGc4Sjc3NUItcDVSb1FobmFaNF8yaFhDRm1Xb1NZRW8tVE4wWXRWbUYyWWpGNjY4bW1JeWliTmpCREQwc21Yem5XSnA5bGo4dFNlTXZLUXhFNmFQQ3FPaThDZmR3NEhnODJUbm40bFAwWWfSAcsBQVVfeXFMUGJEYmdhR3Z0U1BLX2JZTHRrTy1mWlhYQmlIRUxZVXlydDVDanJNSWpmYmtvLU1NNVFlaDJXWDJEV0NFWkJpdi1nX1lVcl9oZGUtMWxhc04tTE9qTWQ5b3BUeThxTXQ2NU02TVNabFo3RERxalNDX01BQzlVY0VrSnRzM3lHUE96M1B4cmdpZEFJcWJhLTU4ZTl3czA4b0VyMHMwbHJVUlVQaElNcnhTY0Foa0JRdUhsODg5NnJmWlJ5SUFURUVuMEF2SEk?oc=5",
+      "score": 7,
+      "bullets": [
+        "Hocco, Traya, and Bergner India successfully raised significant funding.",
+        "The funding details were reported by ET Entrepreneur in their funding wrap."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Startups",
+      "title": "India's startup ecosystem sees funding reset in 2026 as investors turn selective - CNBC TV18 - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWk13VmdFZEhMN045bVMyRmZnZjFxOVQwdjJfMS16dDliTzJnY2FnUG9YYi1KMVQ1eEtrdUJWQXRnZnZRZFI4WVRINlNxV1ppb1FFMFBHMi1Fa0ZaUXZEUWNTSG1jWk1UZWtkc3JoQTJqUFlyMndmM0NxNHdrWEUwbU8zWGs5S09LZ3hSWXByUDE2TXg5bW9NdjQ2X0NLWWxOYmJLSmtRSmlaMTVUcnE1Zm4ySDZMQzdGeGc?oc=5",
+      "score": 7,
+      "bullets": [
+        "India's startup ecosystem is experiencing a funding reset in the year 2026.",
+        "Investors are becoming more selective regarding their startup investments.",
+        "The funding trend update was reported by CNBC TV18 and shared on LinkedIn."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Cricket",
+      "title": "SLA vs INDA, 1st Semi-Final (A1 v B2), ACC Men's Asia Cup Rising Stars 2026 - Commentary - Cricbuzz",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZG5nQ3NTNG02eHgzenNaaEFsYThiV05tYWxEZnRrazJsRWRXZGh6MnFzTGFpY2dDWDhpeVZxcVg3aWdVYjJIVDBmcHpYazhxNWhFRENHTDREMXNZTFdMVHJPWGhfaGllSlMzZlQ4R29VeG56M2tra3pGODE2ajhwWWRFeThQMDdGTUpLME9pUER3YUZOY3ZCRlFOSGhiS0RtTndHbHdKa1M1R01NUnJNTnRtNng3R1Rhb0tfalYtSQ?oc=5",
+      "score": 7,
+      "bullets": [
+        "Sri Lanka A faces India A in the 1st Semi-Final of the ACC Men's Asia Cup Rising Stars 2026.",
+        "The match represents the A1 versus B2 stage of the tournament.",
+        "Live commentary and updates are provided via Cricbuzz."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Cricket",
+      "title": "India Vs Sri Lanka Live Score, 2nd T20I: Naman Dhir Strikes First Ball, Kamindu Mendis Departs | SL 89/6 (12.1) - Outlook India",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSWhwUjdVTGhYYktDVmF3a3o3NEdCRHhjRS1Ra29XN3oxeVRZbUFHSGdfQ0J0SDBCR0NQRk1WbWVNWXc1bzJTVUx5X2t0MWszeldtbUEzMllOTFFvWW5Tb3JPdkw2OTZHLWdRNXhtZ2pjUHE2NElUUEhPa21XRXZGV2Y1U1dicmRPaDZLbHlGVzVRSlRESDB0dWo3TWtfcHZhMTFLVnZmS0FRSksxdURoUFlkSE5xTTBqaG12Z1pQNG05MHllZk1lamo4Q2NWTHVCZWZfUUJUcFlMcGVKRGk0d1AwaDB4WVhoR2JV0gH4AUFVX3lxTFB3eWJyNVVlNWViaXRPLXpuNFNxeG8wNEhhVlhFWWZRWWNkQTlNVVJZV2c1bkRmNnBtZ3huQ3RVYXlWNXZHSUlXSDRtNDNtREhCSXVEQWRpN2NpTzB2U1pRSXctSllTSFl0UGFQMmQ0MGR2U0ZLN0NvM2Y2YlowZmRJV2ZBbXI4VkF0UnU2bThoamEwdFo0Q0NpUkhseUdEaDBFVWxncEdkRTZlcmRoSXVtWWJaZ3p4dFktTDJYWGtqWkt6T19GTEZvYlFXQmFudnJUVzRydUVtZUg0V2wxOWM5akNwZW5tRDJUdHdTZnhpVFl1eTVDWElO?oc=5",
+      "score": 7,
+      "bullets": [
+        "India and Sri Lanka played the 2nd T20I match.",
+        "Naman Dhir struck on his first ball during the match.",
+        "Kamindu Mendis departed with Sri Lanka at 89/6 in 12.1 overs."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Cricket",
+      "title": "India vs Sri Lanka LIVE: Second T20 cricket international - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlhFZEtCb3ZSZzYwX0hwZDg3Z2FFdXRxXzRod2Z6WEN4RFBXc0J3RW1pQUJfbFJVSFB1Q2M1T0RQRkhucVVVQkZFYXFMUzBZMlBfekpHNTg3VUNkVTVIejkyX1FLLVZiTWJMdHFzaFpqc044M2dPWnZpemNrR29wY05OWExRQ0JlQUVicFBRT3B0TDlzNlI4RXpnRC1WVTBGS2Iw0gGoAUFVX3lxTE9uWVdMcmVvM0piamhrVFJQRlQ0QlBWNXVWSnVqY2Q5dFZfNk5QYmtqTlQzQ0xiZ211RW1vMnZ4X1JSaDJEMUZEZmo4SlZJbU8yR25KNVBRRTZtdlVMcUNtUmh1WEdrbkEyOHRoNkFOekhLRGZYYndiTmdIRjByb1dPejZMZ0pwRTNwbUFqanJrZVQwcDJOOTRSZ0tGWlItU2FCd3d1SkZqTQ?oc=5",
+      "score": 7,
+      "bullets": [
+        "India and Sri Lanka are playing the second T20 cricket international match.",
+        "The live coverage of the cricket event is provided by Al Jazeera."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
       "category": "Tamil Nadu Politics",
-      "title": "Anbumani condemns murder of woman in Coimbatore; Annamalai questions functioning of Singappen force",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-condemns-murder-of-woman-in-coimbatore-annamalai-questions-functioning-of-singappen-force/article71852247.ece",
-      "score": 7,
-      "bullets": [
-        "PMK president Anbumani Ramadoss condemned the brutal murder of a young woman techie by her estranged boyfriend in Coimbatore.",
-        "Mr. Anbumani pointed to increasing crimes against women and the acquittal in the Vilathikulam Class XII girl case as factors emboldening criminals.",
-        "K. Annamalai questioned the functioning and ground effectiveness of the 'Singappen' special force and the 'Kaaval Uthavi' app following the incident."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "Tamil Nadu Politics",
-      "title": "Cybercriminals target former Advocate General P.S. Raman",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/cybercriminals-target-former-advocate-general-ps-raman/article71852789.ece",
-      "score": 7,
-      "bullets": [
-        "Tamil Nadu's former Advocate General P.S. Raman nearly fell victim to a phishing attempt by cybercriminals attempting to access his bank accounts.",
-        "The fraudsters impersonated a Data Protection Board official and a Colaba police officer, claiming his Aadhar card was used in a SIM card scam.",
-        "Mr. Raman became suspicious when asked to click a WhatsApp link for a police clearance certificate and disconnected the call."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "Tamil Nadu Politics",
-      "title": "TNCC to protest in Thanjavur against Mekedatu project on December 26",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tncc-to-protest-in-thanjavur-against-mekedatu-project-on-december-26/article71852952.ece",
-      "score": 7,
-      "bullets": [
-        "The Tamil Nadu Congress Committee (TNCC) will hold a protest in Thanjavur on December 26 against the proposed Mekedatu dam.",
-        "TNCC president Manickam Tagore accused the Karnataka government of pursuing the project and alleged the Centre is facilitating the move.",
-        "The protest aims to oppose the National Board for Wildlife's approval for preliminary survey works and demand the withdrawal of survey approval."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "World Business",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "score": 7,
-      "bullets": [
-        "South Korea's Supreme Court dismissed an appeal by SK Group chairman Chey Tae-won, concluding a nine-year divorce battle.",
-        "Chey is required to pay a settlement of 944bn Korean won, equivalent to approximately $706m, to his ex-wife Roh Soh-yeong.",
-        "The court upheld a ruling that entitled Roh to a third of the pair's marital assets in one of the country's most expensive divorce cases."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "Indian Politics",
-      "title": "A Madras HC Verdict That Puts India's Quota Politics On Notice - Swarajya",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkNkQlVac055TXp1MEdYdzhpNnZsQ1RVZWlvNXNzaHJuTTNSYXUyQ2JqM0p1QlpoR1J4MTJxSi01OGhIUnlnM19BUlR4VmpQSzVLYndxb0ZCVFdJaTBtekF1NWt5UURpZWVndzVJanQ4cnVoVzV4andnQUdsWjF6UGRfbGstQ25zd0RyY21mT1hDZUYxVnBrZzF3V0LSAawBQVVfeXFMUHdScUY5VHZPT1lfU0swU2dlcnVLaG84RDhWYTJzZUMzUWIza3ZodmpTLThqemxma3R1cVNtM2U3ckhPcnpDY0M1bXFYT29LRWUyWUdTa3pfVk9QSW9BYjB5N0JHQzN6bHdMSWwyb0FJTjV4bUY2TUpheHRVRER3VDZlUms1NzhZNl8tMHFULUlCYlppOXZLZ0gtdkNEZklHekhURnBSaTZ4dW1WNg?oc=5",
-      "score": 7,
-      "bullets": [
-        "The Madras High Court delivered a verdict regarding quota politics in India.",
-        "The report on the verdict was published by Swarajya."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "Indian Politics",
-      "title": "Congress protests purification ritual after Rahul Gandhi\u2019s visit to Asansol",
-      "link": "https://www.thehindu.com/news/national/west-bengal/proud-to-be-considered-impure-by-bjp-rss-rahul-on-shuddhikaran-row/article71852523.ece",
-      "score": 7,
-      "bullets": [
-        "Congress protested in and outside the Lok Sabha over Rahul Gandhi being stopped from visiting the blast-hit Chinakuri coal mine site in West Bengal.",
-        "Priyanka Gandhi Vadra condemned BJP workers for performing a purification ritual with Gangajal on a road after Mr. Gandhi's convoy passed through.",
-        "Lok Sabha proceedings were adjourned till noon after Congress MPs stormed the Well raising slogans over the incident."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "Indian Politics",
-      "title": "Chief Minister Chandrababu Naidu moots 100-bed multi-speciality hospital in every Assembly constituency",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-moots-100-bed-multi-speciality-hospital-in-every-assembly-constituency/article71852895.ece",
-      "score": 7,
-      "bullets": [
-        "Chief Minister N. Chandrababu Naidu directed the Health Department to establish 100-bed multi-speciality hospitals in every Assembly constituency, focusing on 63 backward constituencies.",
-        "He instructed officials to bring policy-related proposals for the hospitals before the next Cabinet meeting while expanding infrastructure without adding financial burden to the State exchequer.",
-        "Plans were reviewed to issue digital health cards to NTR Vaidya Seva scheme beneficiaries and integrate them with the Sanjeevani system."
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "Premier League",
-      "title": "Anthony Barry to Ipswich off: England assistant misses out on Premier League job - talkSPORT",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQlpUdG9IQnB0bW1qamUxYnRrdnFlbUFrOUhmSk1BLU1BdUxXUEJkYUVPRE5hV1lwU3R5LVRWTmpVOThtYVdGSXNSYjRtUjJZVFl3RFlyM3lGTVp1M1FVeFVIeHE4U1BOZUlqQW1UQi04WnhBck9YaDVfc3JqLUM5YmZQRG9sRDVtRjFqR1pCOElUTTdvTEhmNTNaSXRWMHc?oc=5",
-      "score": 7,
-      "bullets": [
-        "Anthony Barry's move to Ipswich has been called off",
-        "The England assistant missed out on the Premier League job"
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "Premier League",
-      "title": "Enzo Maresca issues warning as Manchester City fight to get back into title contention - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUxBMjVrZEJidEVNeUhTMkUtQnk3OS1KVGdLVllhSzMzVkw2dDczUFdMSU9sM3hlY2EwVW0tUWMwWDBQTWw0Rkg1V0tkZ0RwUDBxTWFHeDBmZUdHX1pBTHlXTnllX1ROb2VXbGdsZWlCX0lrVjllQ0hheXVsb0dnM2VaX2hBNVBZTHBoWkpJbzkwdnd5em56RW5zQTZHZjRRaFpDSEJSYl8?oc=5",
-      "score": 7,
-      "bullets": [
-        "Enzo Maresca issues a warning",
-        "Manchester City fights to get back into title contention"
-      ],
-      "saved_at": "2026-12-24T14:20:34.495575"
-    },
-    {
-      "category": "Indian Politics",
-      "title": "Why Rahul Gandhi\u2019s Solo Politics Could Weaken India\u2019s Opposition - Frontline Magazine",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUozMTZXckc3MkoyWS1VY2RJNk5YZGJGOXdDbk9PYTZxRng1QVFpbWV5T3FEd0pVekRWbThWYi1yQWhsVnA5UlpKcWFaZzBQMFpBUVM5cFZpRG9qZE14Tk9xdWJ6Ym1EQ3JLdGM5V0JScGduR0oxX3FGOG9DamdSeXBPUWRDZnF6b3o2NTYtVldaMm1uLVdBbTVhd0FVNGJEWWQxcTVR0gGsAUFVX3lxTFBGVXBWRkZ3anBnN2hGNXRfRzgtU2hpZVhscVJWZlFiU2JrQnM1WC1xeGxnUUYybHl5TGpLZXhMNFVwdzY0RFFIUnIwMDRiLW5GRHhRUThLSzh1VmhBZ1hEeDhJb3NlS2J3dEVwZVp2YXpwMWFVdkJlak1UdUVBMnpzdG9LUFA0dzFoNEN0YW5NR3Y4Nm1ndUltWDFEbV92Tzk5VnRvZjRUYWs3czg?oc=5",
+      "title": "T.N. govt. promotes two 1996-batch IAS officers to Chief Secretary Grade",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-promotes-two-1996-batch-ias-officers-to-chief-secretary-grade/article71853727.ece",
       "score": 6,
       "bullets": [
-        "Discussion published by Frontline Magazine regarding Rahul Gandhi's solo politics.",
-        "Analysis focuses on the potential impact of solo political strategies on India's opposition."
+        "The Tamil Nadu government promoted 1996-batch IAS officers A. Karthik and Dharmendra Pratap Yadav to Chief Secretary Grade.",
+        "Mr. Karthik is designated as Additional Chief Secretary for Home, Prohibition and Excise.",
+        "Mr. Yadav is designated as Additional Chief Secretary for Rural Development and Panchayat Raj."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
       "category": "Indian Politics",
-      "title": "Kashmir\u2019s separatist legacy meets a new generation of politics - Deccan Herald",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQnNEVTR4bzdYcm9rNko4TmkzdEx5RkpRaTlKV0dwX2dWMzBpbXUtcHUtQmt5ZEhyaDFvMi1KQ1pxOW9aUmNuQTVjM1hxMWJQbFRxVU5pODV4eXQwcWNXWDdMZ25qMUdMLVVydVM4MGJjNFhaZlNUaGhkODVsVll3OUowZkNObGd4Y2VnZkFpc2lIZ0R0V0Y4dFlJYnROUFhUSzl4dmtfYTJrai1feXFmaGs3UDNHODJqaWNvZXMySQ?oc=5",
+      "title": "CSIR-NIIST in Keralam bags honours in national-level assessment",
+      "link": "https://www.thehindu.com/news/national/kerala/csir-niist-in-keralam-bags-honours-in-national-level-assessment/article71854041.ece",
       "score": 6,
       "bullets": [
-        "Kashmir's separatist legacy is intersecting with a new generation of politics.",
-        "The report discusses political developments in Kashmir.",
-        "Published by Deccan Herald."
+        "CSIR-NIIST secured the second-highest overall score in the IRTS assessment by NITI Aayog and FAST India.",
+        "The institute was recognized as a top performer in translation pathways with a score of 74.7 out of 100.",
+        "It recorded the highest licensing and technology-transfer income per 100 scientists, amounting to \u20b9462.9 lakh."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Tech & AI",
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw?oc=5",
+      "score": 6,
+      "bullets": [
+        "Technology significantly reshaped South Korea in the year 2026.",
+        "Developments ranged from a KOSPI boom to innovations in K-pop AI.",
+        "The overarching impact of these technological changes was reported by CNBC."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
+    },
+    {
+      "category": "Cricket",
+      "title": "IPL in a league of its own, PSL owners should avoid tall claims: Mushtaq Ahmed - Rediff.com",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ2J6RnZHNV9OOTZfMU5jX2lnUy1GQ0Zua3VxR2ZtVUJpX0xYU3REV0RNTFdUMnB5dWJnRlhfNnh4dXpFUUVYb2o2SDRMMkx2ZXYxcnMtUkFQVzJZMVRDYUp5UXZ0VmFtUXJGNm5Tbm5idmExeUI3STBrM3pWQnhmN0JCaGRCaGVGT1lEamN0T0tEdUlLYzRRTGtld1poNnBPRWdsOWV4d3NTQ1RqQXRaS0cyRmJEOHJoYzgwOWhqWTRtbWdyVkdQXzdTc0FUS1hWcEdiZmVJSE9qVWdjSHfSAeABQVVfeXFMT2ZpemFlUmlHdThpMmZkckJmdzhTOTBJVFNuZDk3NGx5enpxdU9Ga3lGUHduWVJOV05TTkFoUXBaTHJRNHE3aTdwenJtek9yZW5pSkNuT3lEYWptYm1jTkhwZDl2LUxUaHlZdlJveDRrVUM5MVBHV3JadXF1aXBPcVkwaHNZV1VYb0NVM1RQVXFzaWh1Nm5peUxtWGxWOUhPTGl6aExHUVJYcjhIeHVubm5RTnZZUkNpOW5sc0xlNWJES0dIUkw4SXNJdVFtVF9OR3NzbWNtcE9oblAzVV9FMkU?oc=5",
+      "score": 6,
+      "bullets": [
+        "Mushtaq Ahmed stated that the IPL is in a league of its own.",
+        "He advised PSL owners to avoid making tall claims."
+      ],
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     },
     {
       "category": "Premier League",
-      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026 - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMHBxTVh2VkNuQ3JVVnE2TXVDZmZfZVJFZGQ5S25jRldMUS1wMzFIUkNsclZJTS1kRFRWZXpJV29tb2k5S2sxZnVud0Y5d0xzdFp2dm9vUUVnbGJDN2FVN0NGWkRVSVgxRXZmVmZpeGFyZ2FWTXhjU2RvOUdYXzNISTlmNXZVbVloNDRINlRlT3BrcFV4WVE2NHRncTFoLUE?oc=5",
+      "title": "Staying in the Premier League is 'hard' - Aluko - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yZDlnVmUxZnJBM0N6YlBKWGhCX3ZXVUF3OFdnbXlSYXg3MUVHXy1Qd3gzdmMyNVZkTms0TUNMb3NhWkVKV3hmNWhRYVZjUkttdlBuVENsQUduTE54UlZ1TnI1cEtiVDNE?oc=5",
       "score": 5,
       "bullets": [
-        "The Guardian published an alternative awards feature for the Premier League covering 2026.",
-        "The article focuses on statistics such as errant shooting, most fouls, and supersubs."
+        "Aluko discusses the significant challenge of staying in the Premier League.",
+        "The comments highlight the competitive difficulty of maintaining top-tier status."
       ],
-      "saved_at": "2026-12-24T14:20:34.495575"
+      "saved_at": "2026-12-24T22:13:51.656060+05:30"
     }
   ]
 }
