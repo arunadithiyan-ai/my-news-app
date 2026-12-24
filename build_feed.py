@@ -14,7 +14,16 @@ import trafilatura
 IST = ZoneInfo("Asia/Kolkata")
 NOW = datetime.now(IST)
 
-GOLD_URL = "https://www.goodreturns.in/gold-rates/karur.html"
+GOLD_CITIES = {
+    "Karur": "https://www.goodreturns.in/gold-rates/karur.html",
+    "Chennai": "https://www.goodreturns.in/gold-rates/chennai.html",
+    "Coimbatore": "https://www.goodreturns.in/gold-rates/coimbatore.html",
+    "Bengaluru": "https://www.goodreturns.in/gold-rates/bangalore.html",
+    "Coorg (Madikeri)": "https://www.goodreturns.in/gold-rates/madikeri.html",
+    "Mysuru": "https://www.goodreturns.in/gold-rates/mysore.html",
+    "Mumbai": "https://www.goodreturns.in/gold-rates/mumbai.html",
+}
+
 BROWSER_HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -34,6 +43,12 @@ RSS_TIMEOUT = 12
 SIMILARITY_THRESHOLD = 0.65
 
 FEEDS = {
+    "Wars & Conflicts": [
+        "https://news.google.com/rss/search?q=Russia+Ukraine+war&hl=en-IN&gl=IN&ceid=IN:en",
+        "https://news.google.com/rss/search?q=Iran+Middle+East+war+conflict&hl=en-IN&gl=IN&ceid=IN:en",
+        "https://news.google.com/rss/search?q=Dubai+UAE+conflict+war+tension&hl=en-IN&gl=IN&ceid=IN:en",
+        "https://news.google.com/rss/search?q=world+war+conflict+news&hl=en-IN&gl=IN&ceid=IN:en",
+    ],
     "Karur News": [
         "https://news.google.com/rss/search?q=Karur+Tamil+Nadu&hl=en-IN&gl=IN&ceid=IN:en",
         "https://news.google.com/rss/search?q=Karur+news&hl=en-IN&gl=IN&ceid=IN:en",
@@ -62,9 +77,30 @@ FEEDS = {
         "https://feeds.bbci.co.uk/sport/football/premier-league/rss.xml",
         "https://news.google.com/rss/search?q=Premier+League&hl=en-GB&gl=GB&ceid=GB:en",
     ],
+    # Optional topics friends can enable in Customize
+    "Karnataka News": [
+        "https://news.google.com/rss/search?q=Karnataka+Coorg+Kodagu+Bengaluru&hl=en-IN&gl=IN&ceid=IN:en",
+    ],
+    "Mysuru News": [
+        "https://news.google.com/rss/search?q=Mysuru+Mysore+news&hl=en-IN&gl=IN&ceid=IN:en",
+    ],
+    "Coorg News": [
+        "https://news.google.com/rss/search?q=Coorg+Kodagu+Madikeri+news&hl=en-IN&gl=IN&ceid=IN:en",
+    ],
+    "Tech & AI": [
+        "https://feeds.bbci.co.uk/news/technology/rss.xml",
+        "https://news.google.com/rss/search?q=Artificial+Intelligence+technology&hl=en-IN&gl=IN&ceid=IN:en",
+    ],
+    "Startups": [
+        "https://news.google.com/rss/search?q=India+startup+funding&hl=en-IN&gl=IN&ceid=IN:en",
+    ],
+    "Cricket": [
+        "https://news.google.com/rss/search?q=Indian+cricket+team&hl=en-IN&gl=IN&ceid=IN:en",
+    ],
 }
 
 MIN_SCORE = {
+    "Wars & Conflicts": 5,
     "Karur News": 4,
     "Tamil Nadu Business": 5,
     "Tamil Nadu Politics": 5,
@@ -72,6 +108,12 @@ MIN_SCORE = {
     "World Business": 6,
     "Indian Politics": 5,
     "Premier League": 5,
+    "Karnataka News": 5,
+    "Mysuru News": 4,
+    "Coorg News": 4,
+    "Tech & AI": 6,
+    "Startups": 6,
+    "Cricket": 5,
 }
 
 
@@ -154,27 +196,23 @@ def ask_ollama(prompt, max_retries=3):
     return json.loads(res.json()["response"])
 
 
-def get_previous_gold_card():
-    prev = load_json(NEWS_FILE, {})
-    for c in prev.get("cards", []):
-        if c.get("category") == "Gold Price Karur":
-            return c
-    return None
+def fetch_gold_by_city():
+    prev_news = load_json(NEWS_FILE, {})
+    prev_gold = prev_news.get("gold_by_city", {})
+    results = {}
 
+    for city, url in GOLD_CITIES.items():
+        print(f"\nFetching Gold Price for {city}...")
+        try:
+            r = requests.get(url, headers=BROWSER_HEADERS, timeout=15)
+            if r.status_code != 200:
+                raise RuntimeError(f"HTTP {r.status_code}")
 
-def fetch_gold_card():
-    print("\nFetching Gold Price Karur (direct from Goodreturns)...")
-    r = requests.get(GOLD_URL, headers=BROWSER_HEADERS, timeout=15)
-    if r.status_code != 200:
-        print(f"  -> Failed with HTTP {r.status_code}")
-        return None
+            text = trafilatura.extract(r.text, include_tables=True) or ""
+            if not text:
+                raise RuntimeError("No text extracted")
 
-    text = trafilatura.extract(r.text, include_tables=True) or ""
-    if not text:
-        print("  -> Could not extract text from Goodreturns.")
-        return None
-
-    prompt = f"""Extract today's 1-gram gold prices in Karur AND whether each increased, decreased, or stayed unchanged compared to the previous day using the (+/-) numbers in the "Today Gold Price Per Gram in Karur" table.
+            prompt = f"""Extract today's 1-gram gold prices in {city} AND whether each increased, decreased, or stayed unchanged compared to the previous day using the (+/-) numbers in the "Today Gold Price Per Gram" table.
 Do NOT add fluff, history, or advice.
 Reply ONLY with valid JSON:
 {{
@@ -188,22 +226,31 @@ Reply ONLY with valid JSON:
 Text:
 {text[:6000]}
 """
-    ai = ask_ollama(prompt)
-    print("  -> KEPT")
-    return {
-        "category": "Gold Price Karur",
-        "title": "Gold Rate Today in Karur (1g)",
-        "link": GOLD_URL,
-        "score": 10,
-        "bullets": ai.get("bullets", [])[:3],
-    }
+            ai = ask_ollama(prompt)
+            bullets = ai.get("bullets", [])[:3]
+            if bullets:
+                results[city] = {
+                    "title": f"Gold Rate Today — {city} (1g)",
+                    "link": url,
+                    "bullets": bullets,
+                }
+                print(f"  -> KEPT ({city})")
+            else:
+                raise RuntimeError("Empty bullets")
+        except Exception as e:
+            print(f"  -> Failed for {city} ({e})")
+            if city in prev_gold:
+                results[city] = prev_gold[city]
+                print(f"  -> Reused previous cached rate for {city}.")
+
+    return results
 
 
 def score_and_summarize(category, title, text):
     prompt = f"""You are a strict Chief Editor for a personalized, zero-gossip news app.
 Score this article's importance from 1 to 10:
-- 9-10: Major breaking event, market crash, major policy/law, election result, RBI/Fed decision.
-- 7-8: Significant business/economic/local Karur impact, major investment, big Premier League result/transfer.
+- 9-10: Major breaking event, major war escalation/ceasefire, market crash, major policy/law, election result, RBI/Fed decision.
+- 7-8: Significant conflict update, business/economic/local impact, major investment, big Premier League/Cricket result.
 - 4-6: Routine update, opinion piece, minor news.
 - 1-3: Fluff, clickbait, gossip, horoscope, ads.
 
@@ -292,16 +339,7 @@ mode = (
 )
 print(f"Running with: {mode} | IST: {NOW.strftime('%b %d, %Y %I:%M %p')}")
 
-gold_card = None
-try:
-    gold_card = fetch_gold_card()
-except Exception as e:
-    print(f"  -> Gold fetch error: {e}")
-
-if not gold_card:
-    gold_card = get_previous_gold_card()
-    if gold_card:
-        print("  -> Reused previous Gold Price Karur card.")
+gold_by_city = fetch_gold_by_city()
 
 seen_list = load_json(SEEN_FILE, [])
 seen_links = set(seen_list)
@@ -357,7 +395,6 @@ for category, urls in FEEDS.items():
                 ai = score_and_summarize(category, entry.title, text)
                 score = int(ai.get("score", 0))
 
-                # Mark as seen only after API succeeds
                 seen_links.add(entry.link)
                 seen_list.append(entry.link)
 
@@ -402,7 +439,6 @@ save_seen(seen_list)
 
 unique_cards = deduplicate_cards(raw_cards)
 
-# Balance per category: top 5 per category + Breaking News Override (score >= 9)
 by_cat = {}
 for c in unique_cards:
     by_cat.setdefault(c["category"], []).append(c)
@@ -421,17 +457,19 @@ for cat, items in by_cat.items():
 balanced_cards.sort(
     key=lambda c: (c.get("score", 0), c.get("saved_at", "")), reverse=True
 )
-final_cards = ([gold_card] if gold_card else []) + balanced_cards
 
 output = {
     "updated_at": NOW.strftime("%b %d, %Y at %I:%M %p IST"),
-    "cards": final_cards,
+    "gold_by_city": gold_by_city,
+    "available_categories": list(FEEDS.keys()),
+    "cards": balanced_cards,
 }
 
 with open(NEWS_FILE, "w") as f:
     json.dump(output, f, indent=2)
 
 print("\n--- Run Summary ---")
+print(f"Gold cities saved:      {list(gold_by_city.keys())}")
 print(f"New verified & kept:    {stats['kept']}")
 print(f"Skipped (pre-dedup):    {stats['skipped_dup']}")
 print(f"Skipped (low score):    {stats['skipped_score']}")
@@ -439,4 +477,4 @@ print(f"Rejected (bad numbers): {stats['rejected_nums']}")
 print(f"Rejected (fact-check):  {stats['rejected_ai']}")
 print(f"API errors:             {stats['errors']}")
 print(f"Per-category kept:      {cat_counts}")
-print(f"Final unique cards:     {len(final_cards)}")
+print(f"Final unique cards:     {len(balanced_cards)}")
