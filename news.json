@@ -1,58 +1,58 @@
 {
-  "updated_at": "Dec 29, 2026 at 08:38 AM IST",
+  "updated_at": "Dec 29, 2026 at 07:40 PM IST",
   "gold_by_city": {
     "Karur": {
       "title": "Gold Rate Today \u2014 Karur (1g)",
       "link": "https://www.goodreturns.in/gold-rates/karur.html",
       "bullets": [
-        "24K: \u20b912,594/g (decreased by \u20b91 vs yesterday)",
-        "22K: \u20b911,544/g (decreased by \u20b91 vs yesterday)",
-        "18K: \u20b99,444/g (decreased by \u20b91 vs yesterday)"
+        "24K: \u20b912,715/g (increased by \u20b9120 vs yesterday)",
+        "22K: \u20b911,655/g (increased by \u20b9110 vs yesterday)",
+        "18K: \u20b99,540/g (increased by \u20b995 vs yesterday)"
       ]
     },
     "Chennai": {
       "title": "Gold Rate Today \u2014 Chennai (1g)",
       "link": "https://www.goodreturns.in/gold-rates/chennai.html",
       "bullets": [
-        "24K: \u20b912,594/g (decreased by \u20b91 vs yesterday)",
-        "22K: \u20b911,544/g (decreased by \u20b91 vs yesterday)",
-        "18K: \u20b99,444/g (decreased by \u20b91 vs yesterday)"
+        "24K: \u20b912,715/g (increased by \u20b9120 vs yesterday)",
+        "22K: \u20b911,655/g (increased by \u20b9110 vs yesterday)",
+        "18K: \u20b99,540/g (increased by \u20b995 vs yesterday)"
       ]
     },
     "Coimbatore": {
       "title": "Gold Rate Today \u2014 Coimbatore (1g)",
       "link": "https://www.goodreturns.in/gold-rates/coimbatore.html",
       "bullets": [
-        "24K: \u20b912,594/g (decreased by \u20b91 vs yesterday)",
-        "22K: \u20b911,544/g (decreased by \u20b91 vs yesterday)",
-        "18K: \u20b99,444/g (decreased by \u20b91 vs yesterday)"
+        "24K: \u20b912,715/g (increased by \u20b9120 vs yesterday)",
+        "22K: \u20b911,655/g (increased by \u20b9110 vs yesterday)",
+        "18K: \u20b99,540/g (increased by \u20b995 vs yesterday)"
       ]
     },
     "Bengaluru": {
       "title": "Gold Rate Today \u2014 Bengaluru (1g)",
       "link": "https://www.goodreturns.in/gold-rates/bangalore.html",
       "bullets": [
-        "24K: \u20b912,594/g (decreased by \u20b91 vs yesterday)",
-        "22K: \u20b911,544/g (decreased by \u20b91 vs yesterday)",
-        "18K: \u20b99,445/g (decreased by \u20b91 vs yesterday)"
+        "24K: \u20b912,715/g (increased by \u20b9120 vs yesterday)",
+        "22K: \u20b911,655/g (increased by \u20b9110 vs yesterday)",
+        "18K: \u20b99,536/g (increased by \u20b990 vs yesterday)"
       ]
     },
     "Mysuru": {
       "title": "Gold Rate Today \u2014 Mysuru (1g)",
       "link": "https://www.goodreturns.in/gold-rates/mysore.html",
       "bullets": [
-        "24K: \u20b912,594/g (decreased by \u20b91 vs yesterday)",
-        "22K: \u20b911,544/g (decreased by \u20b91 vs yesterday)",
-        "18K: \u20b99,445/g (decreased by \u20b91 vs yesterday)"
+        "24K: \u20b912,715/g (increased by \u20b9120 vs yesterday)",
+        "22K: \u20b911,655/g (increased by \u20b9110 vs yesterday)",
+        "18K: \u20b99,536/g (increased by \u20b990 vs yesterday)"
       ]
     },
     "Mumbai": {
       "title": "Gold Rate Today \u2014 Mumbai (1g)",
       "link": "https://www.goodreturns.in/gold-rates/mumbai.html",
       "bullets": [
-        "24K: \u20b912,594/g (decreased by \u20b91 vs yesterday)",
-        "22K: \u20b911,544/g (decreased by \u20b91 vs yesterday)",
-        "18K: \u20b99,445/g (decreased by \u20b91 vs yesterday)"
+        "24K: \u20b912,715/g (increased by \u20b9120 vs yesterday)",
+        "22K: \u20b911,655/g (increased by \u20b9110 vs yesterday)",
+        "18K: \u20b99,536/g (increased by \u20b990 vs yesterday)"
       ]
     }
   },
@@ -75,300 +75,367 @@
   "cards": [
     {
       "category": "Wars & Conflicts",
-      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire - AP News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-      "score": 9,
+      "title": "Ukraine war live: Kyiv hits missile factory in Russia amid \u2018massive attack\u2019 warning - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPei04d2M1clZkVmVhUUo2bmRaM3RxaG50RXY3YkJ0TmdDRnpqYVJLRmczeWd4VWFVWmZLOWNHcHRaRDJYNVZ5emxTOTBsMXctSzRQLThuWFFuUDRvTktVWUVVNFI3N0dUVVNfWWt2clctdFl4U2N3b3Utc011anFUX3BCVUpGbFhiZFUxNWVRUGgwMkhyQ2t3dFlmQjR6Nm1zelM5TExhQ0JVNUVfd2ZVS3JnOHUySk1oZy1waWd4OHJGV0FHbkt1bDhB?oc=5",
+      "score": 8,
       "bullets": [
-        "Russian strikes on Ukraine killed four people ahead of a planned ceasefire.",
-        "The attacks resulted in new blackouts across affected areas in Ukraine.",
-        "The reporting on the strikes was provided by AP News."
+        "Kyiv successfully targeted a missile factory located within Russia during the ongoing war.",
+        "The strike occurred amid warnings of a massive incoming attack.",
+        "Live updates from The Independent covered the escalation in Ukraine."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Tamil Nadu Politics",
+      "title": "Tamil Nadu parties unite against Karnataka\u2019s Mekedatu dam, decide to meet PM Modi - The News Minute",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3YzUmZjMkV1S2ZHZ09QbkNjZXBRWE9OVjA1bVVmeWctaHpKODIxNzljRGlsbkRMWU85Ry0zYnNpZFFzT2gzTjc0OXR0TlFuVkpwUEh2QkxKMHVsQVE5NFhvV1lPV3lYSGtLVFYzNS1JQ3Y5d2Y2T2NiemZkeVF3bXh6WmdtM2cyV0RfNHY5bVA4QVZGV0xwdWdiZFp0YV91ZE1JUnBFLWk2ZFNEUkI3eWNQT0F3b3FfUWZKag?oc=5",
+      "score": 8,
+      "bullets": [
+        "Tamil Nadu political parties united in opposition to Karnataka's Mekedatu dam project.",
+        "The parties decided to seek a meeting with Prime Minister Narendra Modi regarding the issue."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "India Business",
-      "title": "Trump to let China chip curbs become law, testing trade truce",
-      "link": "https://www.thehindubusinessline.com/news/world/trump-to-let-china-chip-curbs-become-law-testing-trade-truce/article71867278.ece",
-      "score": 9,
+      "title": "CAS chaos: Nifty briefly spikes 370 points to cross 25,550 on last monthly expiry in 2026, closes above 25,270",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/cas-chaos-nifty-briefly-spikes-370-points-to-cross-25550-on-last-monthly-expiry-in-2026-closes-above-25270/articleshow/137136733.cms",
+      "score": 8,
       "bullets": [
-        "US President Donald Trump announced he will allow new restrictions on China's access to AI chips to become law.",
-        "The legislative package includes tracking capabilities for AI semiconductors and pressures other nations to follow US export controls.",
-        "China vowed countermeasures against the legislation, which threatens to escalate trade hostilities between the two economies."
+        "Nifty experienced wild volatility and a brief 370-point spike during the closing auction session on monthly expiry.",
+        "Sensex closed 337 points lower at 82,182, while Nifty ended down 116 points at 25,275.",
+        "Rising crude prices, rupee depreciation, and elevated US Treasury yields weighed on market sentiment."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "India Business",
+      "title": "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling",
+      "link": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-wednesday-december-30-a-break-below-this-level-could-trigger-more-selling-11798547462329.html",
+      "score": 8,
+      "bullets": [
+        "The Nifty 50 ended 116 points lower at 25,274.85 and Sensex declined 337 points on December 29.",
+        "Banking, media, and realty stocks faced selling pressure while crude oil prices remained around 91 dollars per barrel.",
+        "Analysts view the 25,000 to 25,200 range as a crucial support zone for the Nifty 50."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "India Business",
+      "title": "Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or extend correction? Price prediction, levels",
+      "link": "https://www.livemint.com/market/stock-market-news/gold-silver-rate-forecast-will-us-fed-minutes-trigger-fresh-rally-or-extend-correction-price-prediction-levels-11798542708346.html",
+      "score": 8,
+      "bullets": [
+        "MCX gold futures for February delivery rose by \u20b91,098 to hit an intraday high of \u20b91,25,689 per 10 grams.",
+        "Silver futures for March delivery gained \u20b93,376 to reach an intraday high of \u20b91,51,990 per kg.",
+        "Markets await the upcoming US Federal Reserve meeting minutes to assess potential interest rate decisions."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "India Business",
+      "title": "India gold rate forecast 2027: After 33% correction from peak, is a rebound on the cards next year? Experts weigh in",
+      "link": "https://www.livemint.com/market/commodities/india-gold-rate-forecast-2027-after-33-correction-from-peak-is-gold-set-for-a-rebound-next-year-experts-weigh-in-11798544945172.html",
+      "score": 8,
+      "bullets": [
+        "Gold prices corrected 33% from their January peak, offering potential accumulation opportunities for medium- and long-term investors.",
+        "SBI Funds Management expects gold to deliver around 15% returns over one year, potentially rising to $4,200 an ounce.",
+        "A stronger US dollar and expectations of further Federal Reserve rate hikes continue to weigh on near-term gold prices."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "India Business",
+      "title": "MHA 2026 year-ender: Anti-Naxal push, narcotics drive & digital census key achievements",
+      "link": "https://www.thehindubusinessline.com/news/mha-2026-year-ender-anti-naxal-push-narcotics-drive-digital-census-key-achievements/article71868916.ece",
+      "score": 8,
+      "bullets": [
+        "The MHA highlighted wiping out Naxalism and aiming for a drug-free India by December 31, 2029.",
+        "Agencies seized over 12,461 quintals of drugs valued at \u20b932,279 crore through November 2026.",
+        "India began Census 2027 on April 1 with a digital rollout backed by a \u20b911,718.24 crore outlay."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "World Business",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "score": 8,
+      "bullets": [
+        "Discount retailer Poundstretcher has filed a notice of intention to appoint administrators.",
+        "The filing provides 10 working days of protection from creditors while efforts to find a new owner continue.",
+        "Poundstretcher employs approximately 3,000 staff and operates around 300 shops across the business."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Indian Politics",
+      "title": "Former CM Biren Singh appointed BJP\u2019s Manipur poll panel chief",
+      "link": "https://www.thehindu.com/news/national/manipur/former-cm-biren-singh-appointed-bjps-manipur-poll-panel-chief/article71868379.ece",
+      "score": 8,
+      "bullets": [
+        "The BJP appointed former Manipur Chief Minister Nongthombam Biren Singh as the Election Campaign Committee chairman.",
+        "MLA Sapam Ranjan Singh replaced Adhikarimayum Sharda Devi as the president of the BJP's Manipur unit.",
+        "Assembly elections for the 60 constituencies in Manipur are scheduled to be held by mid-March 2026."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Startups",
+      "title": "India Startup Funding Hits $11.9B Across 1,623 Rounds - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNakFXM19pejBnb2gxbTJXaC1fUW9WTE1tamUtVWVHTXBGU2VwUlQ3azhjSlVmLS1Lbm5xZnFZSG1NTE9ZbGtkLVNKZnhJbXdOWHczT0VHTXNTUmJKTmZzZy1ESGY3QVJzOTJZX0dVX3Y1cHZnaHpYaThOSDl0TlRIQTZFdnluV0lWanlzTnB1VDQ1TXc?oc=5",
+      "score": 8,
+      "bullets": [
+        "India startup funding reached $11.9 billion.",
+        "The total funding was distributed across 1,623 rounds.",
+        "Data reported by shattered.io highlights significant startup investment activity."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Wars & Conflicts",
-      "title": "War around the world in 2026: Conflict deepens humanitarian crises - upi",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHhNMzBPcklUNGswQncxYmZfSjE1UDlQVV9KWlc4b2lMN25PRXBSYWRnSF9aaWdublhGT3djQTB5dzJlS21DbldFLS1EMXBqazZldkF4c3M5MWZJeVY4SFIxczJ1UldlaE5EQjB5aFRtQmR0T29EeFplcWFXSWZOemU5cWR4MEIzTFZSZHVabmhiN25zRXdaWERWLW9aSEpyTlVYRzZIYzVNZHdPLTRMMm4wWnRnV1M3R0HSAb8BQVVfeXFMTk9BTC0wMzNIUjdneU1JOEtjS1NoU2tGTGQyNzRtVjM2MWd5bkRWTDV3YXpTNDBYVlItSjQ5N2tUaTR5amN2eUk3WGcxOXVqalRLYWxTT2VEVENmbGVoZHU5cnlUSDFvS2RUbl90eU5PdXI1Yk93VzNOT2NvcVdRRkpEWGJvTjRjYmFDR0w0U1ZwM0pJSDE5R0t5MF94WVRJMWRMc1NDc2RvUUE3Y1h5TkJERlZMY2hJVnRQdjc1eDA?oc=5",
-      "score": 8,
-      "bullets": [
-        "Ongoing global conflicts in 2026 continue to deepen severe humanitarian crises worldwide.",
-        "The ongoing wars severely impact populations and exacerbate regional instability."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "India Business",
-      "title": "Market breadth hits 9-month low; weakness visible across segments",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-breadth-hits-9-month-low-weakness-visible-across-segments/articleshow/137124535.cms",
-      "score": 8,
-      "bullets": [
-        "Market breadth hits a 9-month low with weakness visible across large-cap, mid-cap, and small-cap segments.",
-        "Both Sensex and Nifty have declined around 3% so far in December amid thin trading volumes.",
-        "Analysts note that market gains remain concentrated in a few heavyweight stocks across select sectors."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "India Business",
-      "title": "Oil edges up as Hormuz attacks stoke supply concern",
-      "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
-      "score": 8,
-      "bullets": [
-        "Oil prices edged higher in early Asian trading due to shipping attacks in the Strait of Hormuz.",
-        "Brent crude futures increased by 41 cents to reach $90.56 a barrel.",
-        "US West Texas Intermediate futures traded 44 cents higher, reaching $80.33."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "India Business",
-      "title": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
-      "link": "https://www.livemint.com/market/indian-shares-likely-to-see-muted-start-as-hormuz-attacks-lift-oil-prices-11798511102960.html",
-      "score": 8,
-      "bullets": [
-        "Indian shares face a muted market opening due to rising crude prices from Strait of Hormuz attacks.",
-        "Brent crude increased by 1.1% to $91.2 a barrel following shipping tanker strikes near Oman.",
-        "State-owned lenders will focus on cybersecurity preparedness following a finance ministry review request."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "India Business",
-      "title": "Three soldiers killed in Machil avalanche",
-      "link": "https://www.thehindubusinessline.com/news/national/three-soldiers-killed-in-machil-avalanche/article71866015.ece",
-      "score": 8,
-      "bullets": [
-        "Three Indian Army soldiers died and one remains missing following an avalanche in the Machil sector of Kupwara.",
-        "Heavy snowfall has paralyzed normal life in Kashmir, with Srinagar receiving its heaviest snowfall in a decade.",
-        "Weather-related incidents across the region have resulted in at least 11 deaths and widespread road connectivity disruptions."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "Indian Politics",
-      "title": "Central Hall | 850 Seats, One Parliament: How Delimitation Could Reshape India - TheWire.in",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTjFva3NxYW80dGNuS1Vkc0NuT3I4NF9YaWxHYkFqOC1KaE04c2NXZTJSZzgyYnpNNk5DVl9mbmZlWGhBemxOV1pQejBPUmptZmlaNXlnc2poTFFhaHZSZDEzRHJYQmNUX09xVUFSTThrTHFVMUJoYi00anBQa3NnT001cTA5a1ZUSENyY0R2Mmsya3pkX1ZKbm9Yc2lwQnc5M0YtQmptN2JxOE9yTzhwQmJ30gG3AUFVX3lxTE9xdHVHaXRxOVdpTjVJRVN0SzQ2aHlaaDBwOWxWRHBzQ3BfV1NTeUV1U0UwWjZFQ0lMb2EycUo5NURpQnIxTUtvZXhZY3JKaWV0UEI5bzNjSWdaMm5BdDhkOHFhbVF3SDVLalhvZVYyX2FPR01RWHc2UzB0WWJYQk5kajJmZVl4REV0Q2pVNDJnbmc3RlVmSUlwZ1lUY2o5ZUpfNW1WcDFMT05YRHFnaGhUNVFOVmw0bw?oc=5",
-      "score": 8,
-      "bullets": [
-        "Delimitation could potentially reshape India's political landscape with an 850-seat parliament.",
-        "The proposed changes raise significant discussions regarding representation and federal structure."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "Indian Politics",
-      "title": "Telangana SIR: Speaking orders not handed, deleted voters deprived of their right to appeal",
-      "link": "https://www.thehindu.com/news/national/telangana/telangana-sir-speaking-orders-not-handed-deleted-voters-deprived-of-their-right-to-appeal/article71865910.ece",
-      "score": 8,
-      "bullets": [
-        "Over 74 lakh voters were removed during the Special Intensive Revision in Telangana without receiving speaking orders.",
-        "The absence of speaking orders prevents affected individuals from exercising their right to appeal their deletion.",
-        "TPCC committee chairman P. Rajesh Kumar confirmed that no deleted person has received speaking orders."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "Wars & Conflicts",
-      "title": "Are we heading for another world war?: David Kilcullen\u2019s stark warning after US strikes Cuba - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRVNiZHloM25kOW8tYTFCbUY2djNlbXBHU0o5WnRyMXBhQWhXcC1UMHhnTXJ3ZzA0ejBpVjFfdTRMNENHWVk0QXZIZEUtRzV3LXpGVjhIQ1VIczFReDFkNGZPVV9XTG9zeGl0UGEwODU1QUhmbEUzSUE2c3V1NkVSVHdBZGowMWVVUmE4QUVvaVZoblBiREtSM0hsd2k5YVhCamh3d01lRWU2YkU4TVJsRlhkV2FMTExfZGNIYTRPcVFySnJXdlZJRWlrS2o2alZ6ejRPcjZsNWZZc1RCeXNMbmk0NUNueld4Skk3RzdCa2t3aEU?oc=5",
+      "title": "Russia, Ukraine to swap POWs this week: Moscow lawmaker - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3pIVFVpcVpXZy1tdThEZzlUb3B2Z3llQVB1MG5uSVdVTHc4cDlqdTZYdGFkNS1sSzhMZExTWUNRbWxmWVh0Z1FTOG5kai1kOEZNWU4tT0FrbERtUUFmdEIzWlMySmIxb1FHUDk3dWFIYldNcm9CajdUeVljR3NlNmpqTm55WDBLdW83NHFsQm9oZXg2OW5lNEptOXJxZ3hIS0tfazJkQdIBtAFBVV95cUxQNHVfODNlaUV2dXJZYUJNc2NleVdEWlZOWnJvWXJ5dEp3Q1lGcE9vWkNZTXpvWkp3ZnVZOTRXSTZzOUdQRHB3VUIyX2c0MzB4cnFjWlVETWtLVHNYblFwbWViNmtsbWRNRjNXdVRRdUo5cFVUSkh3VllhUHlERDRRMWx1dWNRaHRsbFdTRTF6bl9YZjNJbUVWM01WVkw4T2hNWnYxZzVDVHE5TFc1cUotSHVHcUU?oc=5",
       "score": 7,
       "bullets": [
-        "David Kilcullen issued a stark warning regarding global conflict risks.",
-        "The warning follows recent United States strikes involving Cuba.",
-        "Analysts are questioning the potential trajectory toward a world war."
+        "Russia and Ukraine are scheduled to conduct a prisoner of war swap this week.",
+        "The upcoming exchange was announced by a Moscow lawmaker.",
+        "Details of the swap were reported by The New Indian Express."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Karur News",
+      "title": "Karur Vysya Bank Share Price Target at Rs 405: Axis Securities Initiates Coverage With BUY - TopNews",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTM5UXpVQmlsQ0hWb0JRMlRneFVQV2s5bTJ1WGZYVENJUldGOXZ3YkJyM0NxMkwxVHJzRXozdDY5THNwQnBLSm5KU3ZUXzF4MWR3R2RXVHRRZkNZWFIwc21uTnZTTXFHVXZ6QXNmY3BuM2NuMlBoX09za1Z1QkJ2aXlzRzkwZXI4UklrSnZ3?oc=5",
+      "score": 7,
+      "bullets": [
+        "Axis Securities has initiated coverage on Karur Vysya Bank with a BUY rating.",
+        "The share price target for Karur Vysya Bank has been set at Rs 405."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Tamil Nadu Politics",
-      "title": "At Vijay\u2019s all-party meet, Tamil Nadu united against Mekedatu dam, divided over a Pongal guest - The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPajlJN3NkcnRvSmFxZHZhRHdta1RTazA0YlR4NVpBbEs0bE1EZWR4Tnk2U0UxQVp0UU1fQV81akNzTGxCNmRvdTl2VG1lOVhHOFlpNjhWclZzNkw3bUxZQUFpZDVXV2EweDJ3VkdRY29Od1NqRVNmZ3QtSW5QaU82anVjdlJqckQ1alpPN1NiS2RDSmwwRUloMEk4NEp1SC04VDV2bG4wREtxTVdN0gGzAUFVX3lxTE15eXRJUk52MFNGbFN3QkdwUm9Qdml4RTM2bmVvUlJ6dGVzcHBqVUZnZ0FXbmI5aW40Q25ILXVHZlA5UEZsRGFpUU9sSlc5bnJNMVZWWGJVTVBfdXFObHFxcGhicmppRFlpcVphbjlGMlQ1MTd4TWRHSlRfdHNNZVZPaXNFN00wWk5WRV8wU0o5a3VfcGJPTG91cUowYnBTcjB3cUpvYW1nQ1Q4aWEyUTZOeUpz?oc=5",
+      "title": "Parents of suspect in Coimbatore techie murder transferred to Salem Police Range",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-techie-murder-parents-of-suspect-sanjay-transferred-to-salem-range/article71868745.ece",
       "score": 7,
       "bullets": [
-        "Vijay hosted an all-party meeting in Tamil Nadu regarding the Mekedatu dam issue.",
-        "Participants showed unity in their opposition against the Mekedatu dam project.",
-        "The meeting revealed divisions among attendees regarding a Pongal guest."
+        "Parents of IT professional S. Swathi's murder suspect R. Sanjay were transferred to Salem Range.",
+        "Both parents were serving as Special Sub-Inspectors in Coimbatore prior to their administrative transfer.",
+        "The transfer follows concerns raised by the victim's relatives regarding potential interference with the investigation."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Tamil Nadu Politics",
-      "title": "TVK MLAs submit petition to Speaker against Udhayanidhi Stalin",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
+      "title": "Tamil Nadu CM Vijay inaugurates projects worth \u20b9418.64 crore in Tirunelveli district",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-projects-worth-41864-crore-in-tirunelveli-district/article71867887.ece",
       "score": 7,
       "bullets": [
-        "TVK women MLAs submitted a petition to Speaker J.C.D. Prabhakar alleging breach of privilege.",
-        "The petition targets DMK Legislature Party leader Udhayanidhi Stalin over remarks against Congress MLA Tharahai Cuthbert.",
-        "Speaker Prabhakar stated he will review the petition and announce his decision later."
+        "Tamil Nadu CM C. Joseph Vijay inaugurated completed projects worth \u20b9418.64 crore in Tirunelveli district.",
+        "He laid the foundation stones for 44 new projects at an estimated cost of \u20b952.84 crore.",
+        "The Chief Minister also distributed welfare assistance to beneficiaries under various government schemes."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Tamil Nadu Politics",
-      "title": "IIT-Madras gets \u20b950 crore as donation from 1986 batch alumni",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/iit-madras-gets-50-crore-as-donation-from-1986-batch-alumni/article71866103.ece",
+      "title": "Madurai Corporation council condemns TVK-led govt. over three-day Pongal event",
+      "link": "https://www.thehindu.com/news/cities/Madurai/madurai-corporation-council-condemns-tvk-led-govt-over-three-day-pongal-event/article71868053.ece",
       "score": 7,
       "bullets": [
-        "IIT-Madras secured a record \u20b950-crore donation from its 1986 alumni batch as a reunion gift.",
-        "The 1986 batch donation will support research funds, venture studios, and student living expenses.",
-        "The Class of 1996 pledged \u20b922 crore and the Class of 2001 pledged \u20b915 crore."
+        "Madurai Corporation council members demanded the cancellation of the TVK-led government's Pongal cultural festival.",
+        "Councillors criticized the event due to the State's drought conditions and lavish spending of public funds.",
+        "Objection was also raised against inviting Karnataka Chief Minister D.K. Shivakumar over the Cauvery water dispute."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "Tamil Nadu Politics",
-      "title": "Lawyer appeals against Madras High Court order scrapping BC quota for Christian communities, converts",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/lawyer-appeals-against-madras-high-court-order-scrapping-bc-quota-for-christian-communities-converts/article71866018.ece",
-      "score": 7,
-      "bullets": [
-        "A lawyer filed an appeal in the Supreme Court against the Madras High Court order.",
-        "The High Court had declared the inclusion of certain Christian communities in the BC quota unconstitutional.",
-        "The petition states the classification operated undisturbed for decades through executive government orders."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Indian Politics",
-      "title": "Sheikh Hasina cleared Indian immigration on her own passport",
-      "link": "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece",
+      "title": "561 km India-Bangladesh border in West Bengal remains unfenced: MHA in Parliament - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQXy1TaE5jcUl5LWpMcVNhblRneTQxeGxVeVg2VlEwT25qbHZLdFg1RkJDZDB2d05rYmZLOHhzWVhwWmtndXM2VjItUkwzUDYydkN6allrM0RLcnByZjVRVUoyQ0tjVmwyU1Z1RW9DTDhGWEJ6TkVPY08zNVFDNXJGaXQ3LXFCWS1iTGM0RThoTlFza0stZlBOTDB1dzRGbmhGVzM4a2UxQ1VsamlRaHVuN3lzLUNnTHZTVjdmSkd2djl6WUk5MjNzWE92S1VLc2IyaGVXQ3IwSU0?oc=5",
       "score": 7,
       "bullets": [
-        "Former Bangladesh PM Sheikh Hasina cleared Indian immigration at Petrapole using her passport on December 28, 2026.",
-        "She was allowed because Indian authorities received no written communication from Bangladesh regarding passport cancellations.",
-        "She returned to India after facing a hostile crowd and closed border gates at the Benapole check post."
+        "The Ministry of Home Affairs stated in Parliament that 561 km of the India-Bangladesh border in West Bengal remains unfenced.",
+        "The data concerning the unfenced border region was officially presented by the MHA."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Indian Politics",
-      "title": "Kerala BJP faces intense backlash over FB post \u2018celebrating'\u00a0Jayakumar\u2019s passing",
-      "link": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
+      "title": "Poringalkuthu phase II expansion: SEIAA sets conditions to curb impact on Chalakudy river",
+      "link": "https://www.thehindu.com/news/national/kerala/poringalkuthu-phase-ii-expansion-seiaa-sets-conditions-to-curb-impact-on-chalakudy-river/article71869046.ece",
       "score": 7,
       "bullets": [
-        "Kerala BJP faced severe backlash after a party leader posted a video celebrating Jayakumar\u2019s passing.",
-        "The Chief Minister ordered a police investigation and the BJP suspended party leader Sooraj Elanthoor.",
-        "Leaders across political parties condemned the offensive social media post and demanded strict action."
+        "SEIAA granted environment clearance for the 24 MW Poringalkuthu Phase II expansion project.",
+        "Conditions were set to prevent adverse impacts on the Chalakudy river's downstream water regime.",
+        "KSEB must install a continuous flow-monitoring mechanism to ensure compliance with environmental flow."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "Premier League",
-      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-      "score": 7,
-      "bullets": [
-        "Everton sit 14th in the Premier League amid a growing club crisis and fan backlash.",
-        "American owners the Friedkin Group have put the club up for sale following tensions.",
-        "Manager David Moyes faces mounting supporter criticism during his second spell at the club."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "Premier League",
-      "title": "Man Utd transfer stance could open door to Amad exit",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-      "score": 7,
-      "bullets": [
-        "Manchester United may consider letting Amad Diallo leave next month to strengthen Mauricio Pochettino's squad.",
-        "The club are prioritizing reinforcements in central defence and striker positions in the transfer market.",
-        "A permanent transfer or loan with an obligation to buy would appeal to generate funds."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "Premier League",
-      "title": "Fulham eye V\u00edtor Pereira as replacement for under-fire Arbeloa - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0xqTC1xQmY3UnFsc1lER091ZVd6NDlZck91MHRjM245dEdIYWZWdzJpNWtHMVBfVmJGV1pKTzVwYjhiQlpTSWh1VTdFU24yQ2lOdDNnck5BMzlBODFnSGJoMWF6V0JiRWV0dXlRUHZlOGVFZFRsZVZoQUxmQ1JHVEM2TmFGdm1Vb0hvRzg0M2RpUFhaa3NSRnVpUGVXSHM5ZE5YVF9Fc3FHcENnMHlIYg?oc=5",
-      "score": 7,
-      "bullets": [
-        "Fulham are reportedly considering V\u00edtor Pereira as a managerial candidate.",
-        "Pereira is being eyed as a potential replacement for the under-fire Arbeloa.",
-        "The report regarding the managerial change comes from The Guardian."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "Premier League",
-      "title": "Man United dealt setback in Roberto Fernandez transfer pursuit with Premier League club 'willing' to pay \u00a329 release clause - Sports Mole",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUUZ6X2l5VzgxZXJoenpFaFUzZlhZYUJRZE5WYVI4UHRjYW9rczZFejcweUtuUUZEY1JMaUpVMU84aDMxc19Jd0NfQVA2ZW91dlV1MThveE9YSmZTMVBPQjVIWFdxRDJ0MVJvcGxNOHBOakVzZTd2NnktTU82QVQ5N0JRZy1QWDVNLUV6VDRyWGZqZEo3cDlNblNfN3pMSUNnMnpXXy1zSDI3b0ptRzNyYnhTTHRLM3VTcTV0dEFfQnN6dUhWOHM4bWNSZVlVT1gxUjJuT2RrdHltaV80MlJOcVJISTYxUTNUUHJtc3FQSGdNQVh1RFF4cnlUTGpaeFhOVjJGTktKLXo?oc=5",
-      "score": 7,
-      "bullets": [
-        "Manchester United faces a setback in their pursuit of Roberto Fernandez.",
-        "An unnamed Premier League club is willing to pay his release clause.",
-        "The report comes from Sports Mole regarding the transfer target."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
-    },
-    {
-      "category": "Tamil Nadu Politics",
-      "title": "Government school student felicitated for securing third place in national-level billiards competition",
-      "link": "https://www.thehindu.com/news/cities/chennai/government-school-student-felicitated-for-securing-third-place-in-national-level-billiards-competition/article71866145.ece",
-      "score": 6,
-      "bullets": [
-        "Government school student M. Shalini secured third place in the national-level billiards competition.",
-        "Chengalpattu District Collector M. Veerappan felicitated the student and promised government support.",
-        "The school's billiards room was sponsored by the Venkatraman Memorial Trust to train students."
-      ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Indian Politics",
-      "title": "Opinion: The Politics Surrounding Sheikh Hasina's Return, BNP's Dilemma, And India's Balancing Act - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMThjSFNZVS1zVVBjV0ZHek9YYlFsTVlpc2Rsdkg1cENEWUlyZU8zRGNLT2U1eFZPSk1tTmJMeG9PLVE1US01ZnJoZlNzTzFGMVVmMHM4NC1DdmRNdmRvQlB6OS1pYmRTd0IxRGx1WXdXZU40UzNZd0J5OTMyZWlwaXRjRTA4TTEwdVVXMU5sQTNXYjB5YlRGZWh4M2xyT180Qk5CZGNqOFoxM0pMeXNQNC1ldEItNUtBNUxhekNxRdIBxwFBVV95cUxQRzZSbm5mSTU4c19lY2t0R0UtUTB3bjR6X0ZoVXJ4MXJNRVF4NktJN3plaXoydGpXVzgyVjM1QW1tUk1DblJ5di1MNjRmbkViTkVTWUFPOUhFSTg4NWNEUkhXUEVYcURLcUN0MUNmLUpxcEVNOGNMeXJXcmdGMGJnNzlVeUJQR1NIV1I2aUhMRWthWUsyUy1PTHdRVFAxdkJYZXR2UHZRc0ZRZTFDeHFBN3NfUE1KdmxIU0tGcUQ4VmJFLUtOSzl3?oc=5",
-      "score": 6,
+      "title": "Probe ordered into Ranipet MLA\u2019s educational qualifications",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/probe-ordered-into-ranipet-mlas-educational-qualifications/article71869033.ece",
+      "score": 7,
       "bullets": [
-        "An opinion piece discusses the political implications surrounding Sheikh Hasina's potential return.",
-        "The article highlights the dilemmas faced by the BNP regarding the ongoing political situation.",
-        "It also examines India's balancing act in navigating these regional political developments."
+        "Collector N. Priya Ravichandran ordered an inquiry into Ranipet MLA Thahira's educational qualifications.",
+        "A complaint alleged the MLA filed false SSLC information in her 2026 Assembly election affidavit.",
+        "Education officials are verifying school records and will submit a report after the investigation."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Premier League",
-      "title": "Premier League predictions & Jones Knows' best bets: Manchester United vs Sunderland, Aston Villa vs Liverpool and more! - Sky Sports",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdlV6Tmt2a2I1MDJLMWJIU1lnN09OdndtNlF6NWhVTEw2eUlkcGhHQkIzZnNEcUQ5V3gyVEtYcV9SUUdhWDhPalpGa21GY1VSa0FfdENYOXdZREp1bTNjUmVoRXZMX1lQV2RZdG5hZFBqUnluQlhNeUs5b1FGOUpzQVBXQmZKdDlJWHZnLWF6Zm4yMWdJdW1YUzhiTjdtMl9oU3NYMU9DajJMWFlMajFSWThDYUpnZjNuU25pbVZ1R0hXRjdvUVZpUGRjY0xOUDZjcml6TmZMYXZ4QXBXOUowZjMxZXFuUEpVX1FKOE4zRU1XQlJCblAyTnpCaw?oc=5",
-      "score": 6,
+      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+      "score": 7,
       "bullets": [
-        "Sky Sports published Premier League predictions and best bets by Jones Knows.",
-        "Featured fixtures include Manchester United vs Sunderland and Aston Villa vs Liverpool.",
-        "The article provides analytical previews for upcoming matches."
+        "Chelsea defender Wesley Fofana publicly apologised to fans for a controversial interview with a YouTuber.",
+        "Fofana faced criticism and was booed by supporters following comments regarding a penalty miss.",
+        "Manager Xabi Alonso stated that Fofana must explain himself and apologise for his mistakes."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Premier League",
+      "title": "The potential striker signings that could save a club's season",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+      "score": 7,
+      "bullets": [
+        "Several Premier League teams are expected to target striker signings during the January transfer window.",
+        "Crystal Palace boss Thomas Frank stated Jean-Philippe Mateta cannot leave the club in January.",
+        "Ollie Watkins has expressed no interest in returning to England from Al-Hilal due to potential tax implications."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Premier League",
+      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+      "score": 7,
+      "bullets": [
+        "Manager Mikel Arteta and sporting director Andrea Berta face transfer dilemmas ahead of the January window.",
+        "Arsenal have a glaring need for an elite left-sided attacker and are pursuing winger Antonio Nusa.",
+        "The club have focused on signing experienced win-now players in recent windows under Berta."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Premier League",
+      "title": "Coventry City v Brentford team news: Andrews confirms Jensen injury - Brentford FC",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR2ZieHJvZkdmMHZtcXpSX3hEQVRsT0tiaUlDXy1ITldSSTlVblMyYU9UM0tDc1FZYUx0YTdkTUJ3N2VBd3F0YzcwR1lDaWxMSW9qUGFKcWdQRVU1REtMcXFyY1dXTnM3YktwX3pEZl8tVkhfMmdyZnlmWkNscWlrN3BGbTRORW54QXRpWGl6UWp6OVZtaWt0Ul9yWnRWWVJWRXpJWVg2Zw?oc=5",
+      "score": 7,
+      "bullets": [
+        "Andrews confirms an injury for Jensen ahead of the match.",
+        "The team news update comes directly from Brentford FC.",
+        "Coventry City is set to play against Brentford."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Premier League",
+      "title": "Arsenal make move for \u00a383m Premier League midfielder as January decision is made - Football365",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQk5kN09RU09ONy10Z0xySkl4WnVYU29DdmlMZEpBWmNjY25ZSlZDNTE5NGdQUzl1TGk4MXB1RjNWMnVjUHk1STdRMnpmTzJVUzNHZTRZcTRzR1Vvc3FzUmJVYXZiOGtfOVBiS3BKZWFQYXlYU2MwMXVfMkdraE43MnhkVy1OVXNHUDdMVzYza2o5VzRzM0J0Q2tJUnE?oc=5",
+      "score": 7,
+      "bullets": [
+        "Arsenal have reportedly made a move for a Premier League midfielder valued at \u00a383m.",
+        "A decision regarding the player has been made ahead of the January transfer window."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Tech & AI",
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "score": 6,
+      "title": "\u2018Good Enough\u2019 AI Will Rattle the Top Labs in 2027 - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS3Z2NUc1QTNuUGNuMFhlNjdBYk1ER2NlbmlQNVR1Zm1DYkgwYVpGejFrLWY0YjRXUXZtUElkc0UxdzJMNThjaXJEUTVkbkZtWEhDVzlxdkp5WnNEZU54N2txaEFvQy04ZWM5MTRFRlFLUFQ4TkY2cURYZ0FOMXNPb0VqUVRIUXFTVXItU0JUY1ZreDR6SUM2aXI2ZEJsYVlCZ1k1RDVKMWNMNjFrVk4ydkJBLTBfelZkUmJhbg?oc=5",
+      "score": 7,
       "bullets": [
-        "Meta plans to launch lightweight VR glasses in early 2027 priced at $1,299.",
-        "OpenAI's first hardware device, a mysterious portable AI product, is reportedly planned for a 2027 reveal.",
-        "Apple is reportedly planning a major 20th-anniversary iPhone redesign and smart glasses launch in 2027."
+        "Bloomberg reports that 'Good Enough' AI is expected to rattle top labs in 2027.",
+        "The analysis highlights upcoming shifts within artificial intelligence development."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Tech & AI",
+      "title": "Microsoft CEO questions whether AI boom is leaving people better off - Saudi Gazette",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWNmZE90THhHNXpUM1ZxTDczNDYwbWxHUkpRNWZaYk9yOE1BV1lLcXE0TlZvQmpiX1VrZk45NXYxSHlHdVJQeVRvcGE3UC1jLTZIbVk5NTUyU2JqLWpsb1J6amxuWDA2cV94WUR4VzBxazl6bjl0S2dOZ0I1djlFT1lidUI2UnBzN01NRmtsblRfNm9QV3otZ1IzUXNsalVQSzdBSHkxMmN2a1NoS19ZNkx1b01ObEVicjZxakpNMA?oc=5",
+      "score": 7,
+      "bullets": [
+        "The CEO of Microsoft has questioned if the ongoing artificial intelligence boom truly benefits people.",
+        "The remarks raise concerns about the actual societal impact and value of rapid AI development."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Startups",
+      "title": "India's Biggest Startup Funding Deals of 2026: AI, Fintech and EVs Lead Investments - BW Disrupt",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUZYR2xEUnlhRGdsdDBlSllrMnpud1JVVlQ2aUFsRzU3TWtfU2V3S3JPXzZCR050MEJZbFItX0FkTVFXWkFfZE5EeTdaMk5Fbmh1Qy02dFFoYlFaMkltMFc1REx2S3hOVjZzMWxKT3ZkZ29GdU1Fb3ZXTm94UExyOE1CTmN0MUlYcjJ3akdadUJ6dGEzbDduSGlhbWdOZU1Cano1SEtjaFhvaWl5cjQ5SktDbzAzamZyYzlQcF9Ibw?oc=5",
+      "score": 7,
+      "bullets": [
+        "India's startup funding deals in 2026 are highlighted by BW Disrupt.",
+        "Artificial intelligence, fintech, and electric vehicles are leading the investment sectors.",
+        "The report outlines the biggest startup funding deals in the Indian market."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Startups",
+      "title": "Startup funding in India drops 7% YoY to $10.3 bn in 2026 | Indian venture capital funds raised $1.97 bn | Inshorts - Inshorts",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWhCZDIza2cwUDBiTUlTS0oyWW5fTURyek5rcmJ2N1Zab1d2REdLSGk4Uk1tNGI4Wm1VYlNOcV83RDh1dzhocEk0QllJQW1qOHhwWkhXNDA3TW5rc29TOXYxY3hmakZmeTNIRmtnV2JHRW5fY2tOazZ0T3FUdXpuRWZyY3ZWcDVOSW1uVDY0TFRFOWRxQkI0NGs5ZU9nMXZVeFHSAacBQVVfeXFMTUpuM21rMXBNa1k3MWozV2lEbVBkR1BKYmlGMnVlbG9hTk82MXdFY2MyOTVUaDF6SEY5MExHRVprbTYwREMxS1RmNWZzcHNvT1lpY3daQWJvcTVpNEVlM0U5RXluVnhsSm1wZ1RBb0UwUW1CUEE0bzN3VHAxdDdQazZzYkIwVnBQMG85ckRpaFlBeV9Db2VyZjBMY201ZFloS2hHNmxCWTg?oc=5",
+      "score": 7,
+      "bullets": [
+        "Startup funding in India dropped 7% year-on-year to $10.3 billion in 2026.",
+        "Indian venture capital funds raised a total of $1.97 billion."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     },
     {
       "category": "Cricket",
-      "title": "India\u2019s World Cup, Dhoni\u2019s retirement: Biggest 2026 cricket moments - The Siasat Daily",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdHRnSDJsdkpnZ1NyMk5idXlORHVSQTNOZzFyeE11Sk9YZm53YWpfbTl6QWdBYjJaclBJdEcxNDNaY19yWElxeVlUQ0gtOFFzWFNDNUdmQWlaVWJBcDVOZGl6RnlPVF9sYlBMR3N1RmRBaGd6S004a1BZczBxR3VPdkxvU3RxWHQtbnExcHlWU01UUU85U2ZiUTVZNNIBoAFBVV95cUxQM1hFSVhFbHJxa2hrQXctWmltdy1zM195MUExZm9PQ1pHR21aa0RVYURuVzFjeHAzNXlkbHlBUTR6YXMxZllFT0hHYWVDMnFoa1NuVGRCN04tbkF4bmowSmxtX0pnUEczamtCQTY5d2NlaEZvWkRVdnhFSktIVjQ0LWYxREZaSDRicmxWUEE4NkQ3VzVEdVpvMElCWmV6UGpI?oc=5",
+      "title": "India U-19 squad for women\u2019s T20 series against South Africa: Bhavika leads team ahead of World Cup - Sportstar",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUlNnMmhjeTFwTWhxZDB6MHNKUDYzcHBUMXRUN1c5QWNhNFNGYTFfelpJTFM1aWlvU1VrMlNWRkpPazdnOUVqbUlIdlB0Ym5NczN0VTNLdkc3dEV6MklDM09qSnd6eGtKS2ZKOGczaXRRcE1zbTdnaFZ6YmI4WXlPdDZfc3BMLVl4V3NuaXNhbVZxelM1QVotUzI4YzZDSTdwaDBnVUE2NklXZF81amwybzYzLWY2ZkwwV1J3R1h3ZFZIVS1mWUhOOHY4d1dUcldzb19rd1VDOEVQaXlCN0tr0gHmAUFVX3lxTFBqT20wYnJYRVRtUjA1RDdMNWJhaGtST1BSZGlxN21hRDZkckdHb0Z4SmhPaFB1TkxkNFhVNk9kSm9LRGdFb21Da2Z5djViV0NNVW5TWDMyLXpuU1o0LUJ5YzhrSmNoN1JMRE1VUVFaUE9WUjN3LUJMQlZTbl9YeC0yNWtMWi1VWmV3cXA5WU9JUjhkc25UNzViOW9wWVdEM0V3U3Z6RHllcy1HUTVxN3lrLTlya1Rtd1NTdk0wSGFUSGp1cWlHNW9uLWlrOEdINmh3aTF6YTZESHQtMUMzSUZiajVUQi1R?oc=5",
+      "score": 7,
+      "bullets": [
+        "India announced its U-19 squad for the women's T20 series against South Africa.",
+        "Bhavika will lead the team as captain ahead of the upcoming World Cup.",
+        "The announcement was reported by Sportstar."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Karur News",
+      "title": "Karur Vysya Bank reappoints Ajin Raj as chief of internal vigilance for two years - ETLegalWorld",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX1NaTG5PRHhoSFBmSnFpUVpQcVVLbDV3eFNHVlhNSDl1X01TSWpkSTNsbWZHbG81Ty1yWm9hZ0ZqS2ttbEdwQUt1WG0yeW9jZDN2MFBhakJqSVYxWElUaVJzWkx0YWJqUGtVemhFeGVSY1Z4T0RON3FEX0JmcTVtSHJ3WmtiWDdjRi1KNlF6Y0FWT2tFalBURDlqQ0p5YW5MOFhIVndFcTE0QTlOUlRHaC1Rd21FMDBrdVc4VExCR3J3RVI4MkJfV1FrREtldVZhOTk4SHZYMXdkTlpGX1dsRFhucGdrS2NraWk5a013UdIB9AFBVV95cUxNbzBCcDdCVDJHYmEyeDZETDVYZ25mRnN4TnFfQWtFWDcxMkVjMmVJVEw5UGJSeG1WY2cyVFNlQ0xhWkoxaDJ5aVhXbzhBRzdXcHZlVU5fTVRrN0RhWEJoZWIwc3F1WWhrQlAwODJWZEJCWGpOZmZVRldEMWtWVW1BV1k5QXl1bzJrOTllYzhLNzU1Mm1wMkxVcVVleTRja3pkSUJjVXNJZVdHNkJHTGJXY0dTYXhMME9OTzJLR1pwXy1wamJyaDZ1QW9FMjk0NDdvMXVfbXdnMDVGZWJLZGhzVW5YLWJ3Zld5RVFvTVlrQ2ktdTdY?oc=5",
       "score": 6,
       "bullets": [
-        "The Siasat Daily highlighted India\u2019s World Cup and Dhoni\u2019s retirement as major 2026 cricket moments.",
-        "The article discusses anticipated highlights and significant events in cricket for the year 2026."
+        "Karur Vysya Bank has reappointed Ajin Raj as its chief of internal vigilance.",
+        "The reappointment is for a duration of two years.",
+        "The announcement was reported by ETLegalWorld."
       ],
-      "saved_at": "2026-12-29T08:38:18.257889+05:30"
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Tamil Nadu Politics",
+      "title": "The politics of paint: In Tamil Nadu, TVK\u2019s red-and-yellow \u2018revolution\u2019 is facing colour correction - ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUNUUlZWV2ZBOU9ZOGk4dzRfQTd4V3VGTGwtWUl0T29HWlk4QVVHanZpUlFVZGNuTDZLcVhhSXFCc1VZQm9hMW5RcElwbzRWTkNyOEFvbl92MFdhYmVDc3BoZm1yZWhrWlB0MndfTGZKUDBmUFp0ZFA1ZHFXWHhLc1pFeWhfd3FWUU1vZTdRS3pVcjM1a0hiSGdtblJleVZLZVQ4d1NmUVZXWFktUWZwc3ZlTW54TW9UamtlR3c3OWM0VjBOMk54NGk4ZjXSAdIBQVVfeXFMTXpiWmRlb0phZVNaUkJFai1MUjczckZvQjQyMjNHcGVYOTdVbFptOS1rZHI0d0QtdXRNckFyX0NrYTZPNV9WWUxRSlFua0F4eGt3SjBuS1dpV3p1cDhQMDdVOVFxOXF2eGY2ZXBOano0SUhwbTc3aWdSQlNheVNNVThRS3otQWZZamJTVllWM3Y0S3FWWGpNYWxZWEFHalNDNEc5NGxYOTluRXVoVGFCTTVMS1BteDdnTkdLQXYwYXlLMUlFWU5rS2dLUGtDWU1KR1pB?oc=5",
+      "score": 6,
+      "bullets": [
+        "Tamil Nadu party TVK is facing a colour correction regarding its red-and-yellow theme.",
+        "The political development surrounding the party is highlighted in a recent report by ThePrint."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
+    },
+    {
+      "category": "Indian Politics",
+      "title": "Bangladesh's Hasina gains political heft despite failed homecoming - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS0tpTXVybV92SURLb2FINklOZ2dDX0NZVXFzVVFmWW1ocGZrVWlGbjNwU21NSU95YURHTVZtLWRidkpHRHJVUVVyeGFiMnIzeHgxd1JFLXExVjVLRWd5S1dnOGdRWmgxdGJCZWpremdIU0N4LWtCVUVCYlVjc1laajliMF9pbm01NFQwZUdkMjhKaWNCdXUtaWtkeDZLR1ZjcTVvUjVHcTBlTnZiVUpIMXZjVWxaZDDSAcQBQVVfeXFMT2lYRUNoVXN4eTBmU3FqOE5MblVzVkp3UG5vbDlxSWtPYzd6bjdlQmdKSFRMbDNDcnlPamZyY00zSVlKdkoyU2NqSkhVRmRhUmpVbVhqT1JuRl9vUXEzRmNYR2gwVk1QZVRJN0l1eE5WZHlOdGZGQTdZWXhNdGFMUTEyTTh2WThJLXduZ2h5RDAtbmFiQUt1aWl1aWROZE14WWswRXVORm02dXhhWm52ekJRbWx5N1lBaFdWUWlXaVlZNzFqVQ?oc=5",
+      "score": 6,
+      "bullets": [
+        "Bangladesh's Hasina has reportedly gained political heft.",
+        "The development occurred despite a failed homecoming.",
+        "The report was published by The New Indian Express."
+      ],
+      "saved_at": "2026-12-29T19:40:53.672609+05:30"
     }
   ]
 }
